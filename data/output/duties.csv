@@ -1,0 +1,5 @@
+duty_id,driver_id,route_id,vehicle_id,shift_time,estimated_start,estimated_end,duration_minutes,n_stops,dead_distance_m,total_distance_m
+ecc0d483-5848-4ea1-882d-b786d994df0e,D001,fce57226-cb94-49c2-8ef0-c3b03ac2005c,V001,08:00,07:57,08:50,50,6,1989.05,14216.14
+96927be6-52de-4b4c-84e8-a1893604fd49,D003,b40814bc-2909-4cad-a6e0-43fa71aeb593,V003,08:00,07:54,08:30,30,4,3244.49,6093.19
+2a2dd5ae-1dd1-4eab-abfe-9d4553454543,D004,4263da48-1021-4b19-af2d-28e0af383f08,V004,20:00,19:57,20:42,42,5,1552.62,12117.44
+3e5775da-20a2-4fad-94f2-67a3ee3ffedb,D005,1c59d65a-a1df-497a-b124-ad1f432fec7d,V005,20:00,19:56,20:24,24,3,2382.41,5589.46

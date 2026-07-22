@@ -1,0 +1,1001 @@
+id,name,phone,email,latitude,longitude,zone,shift_time,logout_time,gender,department,is_vip,has_disability,pickup_window_min
+EMP0001,Amit Chatterjee,918181241943,amit.chatterjee1@amrtech.com,12.924329,77.59428,JP Nagar,12:00,21:00,male,DevOps,0,0,10
+EMP0002,Rajesh Gowda,919536146025,rajesh.gowda2@amrtech.com,12.89784,77.621223,HSR Layout,20:00,05:00,male,HR,0,0,10
+EMP0003,Shilpa Sharma,919410529190,shilpa.sharma3@amrtech.com,13.015404,77.671029,KR Puram,00:00,09:00,female,DevOps,0,0,10
+EMP0004,Arjun Yadav,918194819984,arjun.yadav4@amrtech.com,12.88937,77.628455,Bommanahalli,08:00,17:00,male,Infrastructure,0,0,10
+EMP0005,Rashmi Kamath,918193448329,rashmi.kamath5@amrtech.com,12.97939,77.638078,Indiranagar,08:30,17:30,female,Product,0,0,10
+EMP0006,Swathi Naidu,918541804686,swathi.naidu6@amrtech.com,12.986975,77.684607,KR Puram,09:00,18:00,female,Security,0,0,10
+EMP0007,Vinitha Pandey,917536124280,vinitha.pandey7@amrtech.com,12.903459,77.582284,Bannerghatta Road,10:30,19:30,female,Legal,0,0,10
+EMP0008,Prasad Pai,919479708607,prasad.pai8@amrtech.com,12.982323,77.700377,KR Puram,08:00,17:00,male,DevOps,0,0,10
+EMP0009,Archana Gowda,917999829240,archana.gowda9@amrtech.com,12.996733,77.777938,Whitefield,18:00,03:00,female,Security,0,0,10
+EMP0010,Murali Patel,918589915144,murali.patel10@amrtech.com,12.962307,77.648169,Indiranagar,09:30,18:30,male,Finance,0,0,10
+EMP0011,Suresh Rao,919616197747,suresh.rao11@amrtech.com,12.958859,77.677619,Marathahalli,21:00,06:00,male,Marketing,0,0,10
+EMP0012,Swathi Murthy,919748778024,swathi.murthy12@amrtech.com,12.941051,77.617722,Koramangala,10:30,19:30,female,Analytics,0,0,10
+EMP0013,Tarun Nair,917983753977,tarun.nair13@amrtech.com,13.022655,77.640505,Nagavara,18:00,03:00,male,Security,0,0,10
+EMP0014,Usha Dubey,918351531223,usha.dubey14@amrtech.com,13.041214,77.651524,Kalyan Nagar,22:00,07:00,female,DevOps,0,0,10
+EMP0015,Nikhil Menon,918137651678,nikhil.menon15@amrtech.com,12.943899,77.678161,Marathahalli,09:00,18:00,male,Product,0,0,10
+EMP0016,Parvathi Shinde,919506254832,parvathi.shinde16@amrtech.com,12.897154,77.59815,JP Nagar,09:00,18:00,female,HR,0,0,10
+EMP0017,Chandana Gowda,917202363285,chandana.gowda17@amrtech.com,12.936737,77.611573,Koramangala,18:00,03:00,female,Security,0,0,10
+EMP0018,Varun Chauhan,917272849424,varun.chauhan18@amrtech.com,12.999013,77.766335,Whitefield,08:00,17:00,male,HR,0,0,10
+EMP0019,Mohan Kumar,919921794983,mohan.kumar19@amrtech.com,12.988728,77.762411,Whitefield,16:00,01:00,male,Analytics,0,0,10
+EMP0020,Tarun Kapoor,918461042543,tarun.kapoor20@amrtech.com,12.869666,77.604905,Hulimavu,07:30,16:30,male,QA,0,0,10
+EMP0021,Roopa Roy,918131247330,roopa.roy21@amrtech.com,12.906165,77.671545,Sarjapura Road,07:00,16:00,female,Support,0,0,10
+EMP0022,Akshitha Hegde,919744267175,akshitha.hegde22@amrtech.com,12.971407,77.649984,Indiranagar,13:00,22:00,female,Support,0,0,10
+EMP0023,Rajesh Mukherjee,919277851678,rajesh.mukherjee23@amrtech.com,12.992489,77.694784,Mahadevapura,16:00,01:00,male,Legal,1,0,10
+EMP0024,Keerthi Hegde,918028439863,keerthi.hegde24@amrtech.com,12.928051,77.557539,Banashankari,10:00,19:00,female,Engineering,0,0,10
+EMP0025,Roopa Mathur,917297265480,roopa.mathur25@amrtech.com,13.096877,77.572571,Yelahanka,07:00,16:00,female,Infrastructure,0,0,10
+EMP0026,Mohan Patel,918138409539,mohan.patel26@amrtech.com,12.977985,77.738861,Whitefield,10:30,19:30,male,Support,0,0,10
+EMP0027,Savitha Banerjee,919962958940,savitha.banerjee27@amrtech.com,12.970975,77.716774,Doddanekundi,17:00,02:00,female,DevOps,0,0,10
+EMP0028,Murali More,919222971316,murali.more28@amrtech.com,12.901371,77.602531,BTM Layout,08:00,17:00,male,Sales,0,0,10
+EMP0029,Parvathi Tiwari,917988335251,parvathi.tiwari29@amrtech.com,13.031092,77.600803,RT Nagar,20:00,05:00,female,Design,0,0,10
+EMP0030,Praveen Rao,917134917627,praveen.rao30@amrtech.com,12.908197,77.634777,Silk Board,11:00,20:00,male,Security,0,0,10
+EMP0031,Chandana Verma,919315992115,chandana.verma31@amrtech.com,12.929483,77.61754,Silk Board,07:30,16:30,female,Product,0,0,10
+EMP0032,Ganesh Agarwal,918748309234,ganesh.agarwal32@amrtech.com,12.913976,77.621549,BTM Layout,20:00,05:00,male,DevOps,0,0,10
+EMP0033,Anusha Jain,917232663462,anusha.jain33@amrtech.com,12.970445,77.745045,Whitefield,08:00,17:00,female,Marketing,0,0,10
+EMP0034,Roopa Kamath,917469306919,roopa.kamath34@amrtech.com,12.950981,77.723045,Marathahalli,09:00,18:00,female,DevOps,0,0,10
+EMP0035,Sunita Murthy,918986972437,sunita.murthy35@amrtech.com,13.110651,77.589481,Yelahanka,01:00,10:00,female,DevOps,0,0,10
+EMP0036,Mohan Naidu,917217275224,mohan.naidu36@amrtech.com,13.001064,77.656901,Banaswadi,09:00,18:00,male,Marketing,0,0,10
+EMP0037,Shreyas Das,917714300770,shreyas.das37@amrtech.com,12.918528,77.628444,Koramangala,10:30,19:30,male,HR,0,0,10
+EMP0038,Vijay Patel,918627677155,vijay.patel38@amrtech.com,12.956519,77.774496,Whitefield,08:30,17:30,male,Engineering,0,0,10
+EMP0039,Nikhil Swamy,918816803306,nikhil.swamy39@amrtech.com,12.958573,77.725183,Marathahalli,08:30,17:30,male,Analytics,0,0,10
+EMP0040,Ashok Mathur,917664847319,ashok.mathur40@amrtech.com,13.000465,77.544506,Rajajinagar,16:00,01:00,male,DevOps,0,0,10
+EMP0041,Rajesh Nair,918346922426,rajesh.nair41@amrtech.com,12.930821,77.599675,Jayanagar,11:00,20:00,male,Engineering,0,0,10
+EMP0042,Vikram Patel,917244295904,vikram.patel42@amrtech.com,12.975865,77.691939,Marathahalli,08:00,17:00,male,Support,0,0,10
+EMP0043,Manjunath Das,918734202799,manjunath.das43@amrtech.com,12.975254,77.760654,Whitefield,06:30,15:30,male,QA,0,0,10
+EMP0044,Suresh Thakur,917352116052,suresh.thakur44@amrtech.com,13.086825,77.603559,Yelahanka,08:00,17:00,male,HR,0,0,10
+EMP0045,Vidya Verma,919876451163,vidya.verma45@amrtech.com,13.002602,77.593102,Sadashivanagar,07:30,16:30,female,Analytics,0,0,10
+EMP0046,Harshitha Hegde,918963764597,harshitha.hegde46@amrtech.com,12.907993,77.612487,Jayanagar,20:00,05:00,female,Finance,0,0,10
+EMP0047,Tejaswini Dubey,917429416213,tejaswini.dubey47@amrtech.com,12.940959,77.63592,Koramangala,11:00,20:00,female,QA,0,0,10
+EMP0048,Pavithra Rao,918049193572,pavithra.rao48@amrtech.com,13.087593,77.575955,Yelahanka,21:00,06:00,female,Finance,0,0,10
+EMP0049,Sunil Thakur,919808806886,sunil.thakur49@amrtech.com,12.984792,77.714205,Doddanekundi,09:00,18:00,male,Support,1,0,10
+EMP0050,Varsha Naidu,917576775951,varsha.naidu50@amrtech.com,12.956496,77.588035,Basavanagudi,18:00,03:00,female,Data,0,0,10
+EMP0051,Dinesh Swamy,919597724331,dinesh.swamy51@amrtech.com,12.970129,77.650919,CV Raman Nagar,21:00,06:00,male,DevOps,0,0,10
+EMP0052,Ramesh Tyagi,919098228320,ramesh.tyagi52@amrtech.com,12.98046,77.675074,KR Puram,14:00,23:00,male,Data,0,0,10
+EMP0053,Rashmi Murthy,917189351213,rashmi.murthy53@amrtech.com,12.949448,77.752924,Whitefield,15:00,00:00,female,Engineering,0,0,10
+EMP0054,Kiran Chatterjee,918897669065,kiran.chatterjee54@amrtech.com,12.978971,77.563487,Rajajinagar,08:30,17:30,male,Support,0,0,10
+EMP0055,Smitha Menon,919343292475,smitha.menon55@amrtech.com,12.98826,77.646785,Indiranagar,20:00,05:00,female,Engineering,0,0,10
+EMP0056,Anitha Reddy,918323959527,anitha.reddy56@amrtech.com,12.992732,77.538747,Rajajinagar,09:00,18:00,female,Finance,0,0,10
+EMP0057,Pradeep Verma,919929454134,pradeep.verma57@amrtech.com,12.925984,77.641528,Koramangala,09:30,18:30,male,DevOps,0,0,10
+EMP0058,Girish Thakur,917663801533,girish.thakur58@amrtech.com,12.998846,77.721792,Mahadevapura,10:30,19:30,male,Legal,0,0,10
+EMP0059,Ajay Patil,917106456634,ajay.patil59@amrtech.com,13.050971,77.627291,Hennur,16:00,01:00,male,Product,0,0,10
+EMP0060,Bhaskar Chatterjee,918065870178,bhaskar.chatterjee60@amrtech.com,12.918075,77.629737,Koramangala,08:00,17:00,male,Data,0,0,10
+EMP0061,Suresh Agarwal,917955345537,suresh.agarwal61@amrtech.com,13.043341,77.662935,Kalyan Nagar,09:00,18:00,male,DevOps,0,0,10
+EMP0062,Radha Gupta,917101637979,radha.gupta62@amrtech.com,12.995499,77.745691,Whitefield,00:00,09:00,female,Marketing,0,0,10
+EMP0063,Tarun Murthy,918508161137,tarun.murthy63@amrtech.com,13.022708,77.6496,Banaswadi,09:00,18:00,male,Marketing,0,0,10
+EMP0064,Rakesh Sharma,917495389030,rakesh.sharma64@amrtech.com,12.891409,77.658102,Harlur,11:00,20:00,male,Legal,0,0,10
+EMP0065,Ramesh Reddy,917465585404,ramesh.reddy65@amrtech.com,13.027057,77.598522,RT Nagar,07:00,16:00,male,Design,0,0,10
+EMP0066,Shilpa Tyagi,917496694873,shilpa.tyagi66@amrtech.com,13.029503,77.677004,KR Puram,10:30,19:30,female,HR,0,0,10
+EMP0067,Rashmi Kumar,919233040884,rashmi.kumar67@amrtech.com,12.948594,77.743669,Varthur,15:00,00:00,female,Legal,0,0,10
+EMP0068,Karthik Malhotra,917846259450,karthik.malhotra68@amrtech.com,12.915918,77.607412,Jayanagar,18:00,03:00,male,Finance,0,0,10
+EMP0069,Prasad Shetty,919849227494,prasad.shetty69@amrtech.com,12.920662,77.680567,Sarjapura Road,10:30,19:30,male,Security,0,0,10
+EMP0070,Bhaskar Patil,918400944900,bhaskar.patil70@amrtech.com,12.870399,77.627271,Begur,18:00,03:00,male,HR,0,0,10
+EMP0071,Varsha Deshpande,919909058412,varsha.deshpande71@amrtech.com,12.98712,77.705023,Mahadevapura,07:00,16:00,female,Analytics,0,0,10
+EMP0072,Hema Kumar,918305132983,hema.kumar72@amrtech.com,13.030881,77.639186,Hennur,11:00,20:00,female,Data,0,0,10
+EMP0073,Anand Jain,918897456484,anand.jain73@amrtech.com,12.93847,77.607598,Koramangala,06:30,15:30,male,Sales,0,0,10
+EMP0074,Karthik Patel,919829742424,karthik.patel74@amrtech.com,12.895806,77.633812,HSR Sec 5,10:30,19:30,male,QA,0,0,10
+EMP0075,Manoj Banerjee,918008752943,manoj.banerjee75@amrtech.com,12.87477,77.614424,Hulimavu,07:00,16:00,male,Marketing,0,0,10
+EMP0076,Kavitha Das,919040695043,kavitha.das76@amrtech.com,12.971681,77.752438,Whitefield,13:00,22:00,female,Design,0,0,10
+EMP0077,Shankar Dubey,917835092972,shankar.dubey77@amrtech.com,12.959331,77.574687,Basavanagudi,09:00,18:00,male,Analytics,0,0,10
+EMP0078,Harshitha Bose,917023814791,harshitha.bose78@amrtech.com,12.85675,77.617803,Begur,07:00,16:00,female,Legal,0,0,10
+EMP0079,Rashmi Gupta,917755427535,rashmi.gupta79@amrtech.com,12.997559,77.770159,Whitefield,15:00,00:00,female,Infrastructure,0,0,10
+EMP0080,Saritha Pillai,918960488639,saritha.pillai80@amrtech.com,12.893232,77.571257,JP Nagar,08:30,17:30,female,Product,0,0,10
+EMP0081,Nagesh Shetty,918900838388,nagesh.shetty81@amrtech.com,13.041725,77.629367,Nagavara,08:30,17:30,male,Design,0,0,10
+EMP0082,Mohan More,917683577992,mohan.more82@amrtech.com,13.018564,77.658957,Banaswadi,12:00,21:00,male,Analytics,0,0,10
+EMP0083,Shankar Murthy,919238965651,shankar.murthy83@amrtech.com,12.837432,77.655679,Electronic City,17:00,02:00,male,Sales,0,0,10
+EMP0084,Archana Das,918167007513,archana.das84@amrtech.com,12.946764,77.72276,Whitefield,06:30,15:30,female,Finance,0,0,10
+EMP0085,Radha Deshpande,919980491761,radha.deshpande85@amrtech.com,12.910183,77.678709,Sarjapura Road,07:00,16:00,female,Product,0,0,10
+EMP0086,Rajesh Jain,918785736751,rajesh.jain86@amrtech.com,13.033833,77.582621,Hebbal,09:30,18:30,male,Engineering,0,0,10
+EMP0087,Krishna Bose,917083889094,krishna.bose87@amrtech.com,12.910934,77.590404,JP Nagar,06:30,15:30,male,Security,0,0,10
+EMP0088,Pradeep Hegde,918674979897,pradeep.hegde88@amrtech.com,12.911334,77.585125,JP Nagar,20:00,05:00,male,Security,0,0,10
+EMP0089,Karthik Pandey,919590950133,karthik.pandey89@amrtech.com,12.976517,77.537823,Rajajinagar,13:00,22:00,male,Legal,0,0,10
+EMP0090,Amit Deshpande,918443665390,amit.deshpande90@amrtech.com,12.974947,77.776414,Whitefield,12:00,21:00,male,Marketing,0,0,10
+EMP0091,Vinitha Iyer,919672573305,vinitha.iyer91@amrtech.com,12.912032,77.58333,JP Nagar,11:00,20:00,female,Support,1,0,10
+EMP0092,Amit Gowda,919760588734,amit.gowda92@amrtech.com,13.0229,77.664603,Kalyan Nagar,21:00,06:00,male,HR,0,0,10
+EMP0093,Swathi Shetty,917909074012,swathi.shetty93@amrtech.com,12.894374,77.622931,HSR Layout,06:30,15:30,female,Sales,0,0,10
+EMP0094,Girija Patil,918083497965,girija.patil94@amrtech.com,12.96825,77.679459,Marathahalli,09:00,18:00,female,Security,0,1,10
+EMP0095,Pradeep Gupta,919792347639,pradeep.gupta95@amrtech.com,12.872698,77.657434,Kudlu Gate,08:30,17:30,male,QA,0,0,10
+EMP0096,Ganesh Singh,917087531510,ganesh.singh96@amrtech.com,12.968937,77.707347,Marathahalli,20:00,05:00,male,Design,0,0,10
+EMP0097,Shiva Verma,918997305752,shiva.verma97@amrtech.com,12.983639,77.526281,Vijayanagar,08:00,17:00,male,Analytics,0,0,10
+EMP0098,Karthik Ghosh,917491914923,karthik.ghosh98@amrtech.com,12.937873,77.56632,Banashankari,09:30,18:30,male,Infrastructure,0,0,10
+EMP0099,Divya Hegde,919473028098,divya.hegde99@amrtech.com,12.937162,77.586795,Jayanagar,22:00,07:00,female,Marketing,0,0,10
+EMP0100,Santosh Rao,919543040948,santosh.rao100@amrtech.com,12.89645,77.692544,Sarjapura Road,17:00,02:00,male,Analytics,0,0,10
+EMP0101,Sunil Chopra,919578748240,sunil.chopra101@amrtech.com,12.979228,77.701163,Marathahalli,19:00,04:00,male,Infrastructure,0,0,10
+EMP0102,Pradeep Pandey,918839869544,pradeep.pandey102@amrtech.com,12.994221,77.636368,Indiranagar,06:30,15:30,male,Marketing,0,0,10
+EMP0103,Anusha Mathur,917453285987,anusha.mathur103@amrtech.com,12.965286,77.713495,Doddanekundi,00:00,09:00,female,HR,0,0,10
+EMP0104,Ashok Menon,918870403050,ashok.menon104@amrtech.com,13.029644,77.652746,Kalyan Nagar,10:00,19:00,male,Product,0,0,10
+EMP0105,Savitha Mukherjee,919076605983,savitha.mukherjee105@amrtech.com,12.971547,77.647701,Indiranagar,17:00,02:00,female,Sales,0,0,10
+EMP0106,Saritha Gowda,918197987692,saritha.gowda106@amrtech.com,12.875426,77.605283,Begur,10:00,19:00,female,Legal,0,0,10
+EMP0107,Bhaskar Deshpande,918444812497,bhaskar.deshpande107@amrtech.com,12.972772,77.746492,Whitefield,21:00,06:00,male,Engineering,0,0,10
+EMP0108,Pradeep Prasad,918461744198,pradeep.prasad108@amrtech.com,12.908151,77.578092,Jayanagar,17:00,02:00,male,Data,0,0,10
+EMP0109,Priya Mishra,917820581106,priya.mishra109@amrtech.com,12.97074,77.648128,CV Raman Nagar,15:00,00:00,female,QA,0,0,10
+EMP0110,Ganesh Bose,919044804330,ganesh.bose110@amrtech.com,12.989112,77.762375,Whitefield,07:00,16:00,male,Marketing,0,0,10
+EMP0111,Archana Gupta,918736889606,archana.gupta111@amrtech.com,12.983432,77.694614,Marathahalli,09:00,18:00,female,Analytics,0,0,10
+EMP0112,Hema Mishra,918476426754,hema.mishra112@amrtech.com,12.931017,77.63758,Silk Board,17:00,02:00,female,HR,0,0,10
+EMP0113,Vinitha Murthy,918316935719,vinitha.murthy113@amrtech.com,12.88964,77.596086,JP Nagar,11:00,20:00,female,Data,0,0,10
+EMP0114,Lavanya Pandey,919964229896,lavanya.pandey114@amrtech.com,12.857191,77.648336,Electronic City,10:00,19:00,female,Product,0,0,10
+EMP0115,Parvathi Banerjee,919253298195,parvathi.banerjee115@amrtech.com,12.96792,77.723378,Whitefield,07:30,16:30,female,Design,0,0,10
+EMP0116,Radha Pai,917770695571,radha.pai116@amrtech.com,12.966561,77.713202,Marathahalli,12:00,21:00,female,Data,1,0,10
+EMP0117,Asha Tiwari,918254717325,asha.tiwari117@amrtech.com,13.005495,77.649286,Banaswadi,20:00,05:00,female,Analytics,0,0,10
+EMP0118,Arun Kumar,919465587067,arun.kumar118@amrtech.com,12.933276,77.592538,BTM Layout,00:00,09:00,male,Data,0,0,10
+EMP0119,Asha Prasad,919051831252,asha.prasad119@amrtech.com,12.993269,77.751662,Whitefield,02:00,11:00,female,QA,0,0,10
+EMP0120,Akshitha Chopra,917230249217,akshitha.chopra120@amrtech.com,12.973031,77.778158,Whitefield,10:30,19:30,female,Product,0,0,10
+EMP0121,Saritha Pillai,919396905421,saritha.pillai121@amrtech.com,12.992147,77.661463,CV Raman Nagar,13:00,22:00,female,Infrastructure,0,0,10
+EMP0122,Tarun Mishra,918633711193,tarun.mishra122@amrtech.com,13.068951,77.6207,Hennur,08:30,17:30,male,Sales,0,0,10
+EMP0123,Varun Hegde,919442244963,varun.hegde123@amrtech.com,13.041049,77.646404,Kalyan Nagar,13:00,22:00,male,Design,0,0,10
+EMP0124,Girija Verma,919686566602,girija.verma124@amrtech.com,12.923972,77.623193,Koramangala,09:00,18:00,female,DevOps,0,0,10
+EMP0125,Hema Rao,917672302490,hema.rao125@amrtech.com,13.03272,77.661573,Hennur,01:00,10:00,female,Engineering,0,0,10
+EMP0126,Suresh Gupta,918237401063,suresh.gupta126@amrtech.com,13.007083,77.574286,Sadashivanagar,19:00,04:00,male,Analytics,0,0,10
+EMP0127,Radha Prasad,919684603688,radha.prasad127@amrtech.com,12.991354,77.585793,Malleshwaram,19:00,04:00,female,Design,0,0,10
+EMP0128,Rajesh Gupta,919781569954,rajesh.gupta128@amrtech.com,13.035126,77.652083,Kalyan Nagar,09:30,18:30,male,Product,0,0,10
+EMP0129,Deepa Hegde,919555694670,deepa.hegde129@amrtech.com,13.033178,77.579628,RT Nagar,06:30,15:30,female,Analytics,0,0,10
+EMP0130,Nikhil Bose,918306061701,nikhil.bose130@amrtech.com,12.918722,77.604491,JP Nagar,07:30,16:30,male,Analytics,0,0,10
+EMP0131,Arjun Gowda,919568547910,arjun.gowda131@amrtech.com,12.999045,77.718496,KR Puram,20:00,05:00,male,Engineering,0,0,10
+EMP0132,Amit Gowda,917983222878,amit.gowda132@amrtech.com,12.886061,77.645445,Kudlu Gate,08:30,17:30,male,Marketing,0,0,10
+EMP0133,Shreyas Chopra,918157541038,shreyas.chopra133@amrtech.com,12.991683,77.768774,Whitefield,02:00,11:00,male,Design,0,0,10
+EMP0134,Suresh More,918194673401,suresh.more134@amrtech.com,12.910772,77.495449,Kengeri,00:00,09:00,male,Product,0,0,10
+EMP0135,Manoj Agarwal,918494481363,manoj.agarwal135@amrtech.com,12.888905,77.66822,Harlur,07:30,16:30,male,HR,0,0,10
+EMP0136,Rakesh Patil,919979305739,rakesh.patil136@amrtech.com,13.030822,77.638231,Kalyan Nagar,14:00,23:00,male,Sales,0,0,10
+EMP0137,Mohan Reddy,918953462417,mohan.reddy137@amrtech.com,12.997908,77.675678,KR Puram,14:00,23:00,male,QA,0,0,10
+EMP0138,Harish Tyagi,917004943787,harish.tyagi138@amrtech.com,13.114116,77.597308,Yelahanka,20:00,05:00,male,Marketing,0,0,10
+EMP0139,Pratibha Pai,919674192109,pratibha.pai139@amrtech.com,13.036194,77.63716,Nagavara,09:30,18:30,female,Infrastructure,0,0,10
+EMP0140,Sindhu Tiwari,917562697526,sindhu.tiwari140@amrtech.com,12.935539,77.713657,Marathahalli,13:00,22:00,female,Legal,0,0,10
+EMP0141,Amit Srivastava,919615083895,amit.srivastava141@amrtech.com,12.997389,77.569091,Sadashivanagar,06:30,15:30,male,Infrastructure,0,0,10
+EMP0142,Mohan Patil,917400330495,mohan.patil142@amrtech.com,12.928956,77.589059,Jayanagar,09:30,18:30,male,DevOps,0,0,10
+EMP0143,Sanjay Kapoor,917661300942,sanjay.kapoor143@amrtech.com,12.974537,77.720504,Doddanekundi,18:00,03:00,male,Sales,0,0,10
+EMP0144,Girish Agarwal,919028168523,girish.agarwal144@amrtech.com,12.911183,77.599495,JP Nagar,00:00,09:00,male,DevOps,0,0,10
+EMP0145,Shilpa Tyagi,917586298866,shilpa.tyagi145@amrtech.com,12.928664,77.638585,HSR Layout,08:30,17:30,female,Security,0,0,10
+EMP0146,Rakesh Tyagi,918147497835,rakesh.tyagi146@amrtech.com,12.913202,77.596931,Bannerghatta Road,09:00,18:00,male,Security,1,0,10
+EMP0147,Krishna Malhotra,919102989254,krishna.malhotra147@amrtech.com,12.975745,77.647831,CV Raman Nagar,07:30,16:30,male,Security,0,0,10
+EMP0148,Hema Banerjee,919334014365,hema.banerjee148@amrtech.com,12.941695,77.682841,Marathahalli,13:00,22:00,female,HR,0,0,10
+EMP0149,Smitha Das,919455852189,smitha.das149@amrtech.com,12.905427,77.654772,HSR Layout,10:00,19:00,female,HR,0,0,10
+EMP0150,Lavanya Agarwal,918637375316,lavanya.agarwal150@amrtech.com,12.976893,77.542692,Rajajinagar,06:30,15:30,female,HR,0,0,10
+EMP0151,Naveen Mathur,917158998032,naveen.mathur151@amrtech.com,12.902744,77.62598,HSR Layout,07:00,16:00,male,Product,0,0,10
+EMP0152,Arjun Naidu,919258942692,arjun.naidu152@amrtech.com,12.957139,77.686217,Marathahalli,09:00,18:00,male,Legal,0,0,10
+EMP0153,Suresh Menon,917321384892,suresh.menon153@amrtech.com,13.043377,77.57673,Hebbal,18:00,03:00,male,Sales,0,0,10
+EMP0154,Harish Kapoor,917344951668,harish.kapoor154@amrtech.com,12.970043,77.676549,CV Raman Nagar,22:00,07:00,male,Security,0,0,10
+EMP0155,Anand Srivastava,919095718469,anand.srivastava155@amrtech.com,12.956413,77.768372,Whitefield,17:00,02:00,male,Security,0,0,10
+EMP0156,Madhuri Swamy,917977046129,madhuri.swamy156@amrtech.com,12.899974,77.633719,HSR Layout,10:00,19:00,female,Analytics,0,0,10
+EMP0157,Ashok Naidu,918905584866,ashok.naidu157@amrtech.com,12.980381,77.661751,CV Raman Nagar,17:00,02:00,male,Product,0,0,10
+EMP0158,Asha Swamy,918539588337,asha.swamy158@amrtech.com,12.954946,77.762801,Whitefield,21:00,06:00,female,Finance,0,0,10
+EMP0159,Manjunath Joshi,917730074215,manjunath.joshi159@amrtech.com,13.102106,77.576659,Yelahanka,10:00,19:00,male,Product,0,0,10
+EMP0160,Ganesh Mathur,919504640817,ganesh.mathur160@amrtech.com,13.087624,77.584762,Yelahanka,09:00,18:00,male,Product,0,0,10
+EMP0161,Bhaskar Kumar,918998247509,bhaskar.kumar161@amrtech.com,12.959125,77.732687,Whitefield,09:00,18:00,male,Legal,0,0,10
+EMP0162,Pavithra Yadav,918284857706,pavithra.yadav162@amrtech.com,12.978626,77.70558,Marathahalli,14:00,23:00,female,Marketing,0,0,10
+EMP0163,Sunil Singh,918652244897,sunil.singh163@amrtech.com,12.864944,77.605129,Begur,11:00,20:00,male,Security,0,0,10
+EMP0164,Shiva Swamy,918268006448,shiva.swamy164@amrtech.com,13.062099,77.637693,Hennur,07:30,16:30,male,Engineering,0,0,10
+EMP0165,Geeta Chopra,917210643427,geeta.chopra165@amrtech.com,12.930271,77.629753,Koramangala,11:00,20:00,female,Legal,0,0,10
+EMP0166,Mahesh Mukherjee,917988350974,mahesh.mukherjee166@amrtech.com,12.946407,77.598454,Jayanagar,08:30,17:30,male,Design,0,0,10
+EMP0167,Vidya Chopra,919831163141,vidya.chopra167@amrtech.com,12.941743,77.688198,Marathahalli,08:00,17:00,female,Marketing,0,0,10
+EMP0168,Suresh Reddy,918326856608,suresh.reddy168@amrtech.com,12.903004,77.625835,HSR Layout,21:00,06:00,male,Infrastructure,0,0,10
+EMP0169,Manoj Swamy,918403247962,manoj.swamy169@amrtech.com,12.971271,77.744624,Whitefield,01:00,10:00,male,Analytics,0,0,10
+EMP0170,Murali Mishra,919155192095,murali.mishra170@amrtech.com,12.953993,77.724374,Marathahalli,20:00,05:00,male,Legal,0,0,10
+EMP0171,Rohit Swamy,918454770940,rohit.swamy171@amrtech.com,12.910337,77.613127,Silk Board,14:00,23:00,male,Infrastructure,0,0,10
+EMP0172,Radha Chopra,919896552701,radha.chopra172@amrtech.com,13.022043,77.598578,RT Nagar,08:30,17:30,female,HR,0,0,10
+EMP0173,Sneha Kumar,918135840948,sneha.kumar173@amrtech.com,12.873734,77.603652,Hulimavu,09:30,18:30,female,Support,0,0,10
+EMP0174,Ramesh Yadav,918636492037,ramesh.yadav174@amrtech.com,13.023666,77.580053,Hebbal,12:00,21:00,male,Security,0,0,10
+EMP0175,Rohit Sharma,919660933507,rohit.sharma175@amrtech.com,12.938125,77.612057,Koramangala,10:00,19:00,male,Legal,0,0,10
+EMP0176,Suresh Rao,919729039064,suresh.rao176@amrtech.com,13.078091,77.58813,Yelahanka,07:30,16:30,male,Security,0,0,10
+EMP0177,Sanjay Iyer,917194763060,sanjay.iyer177@amrtech.com,12.999198,77.739341,Whitefield,18:00,03:00,male,Engineering,0,0,10
+EMP0178,Savitha Iyer,918669221121,savitha.iyer178@amrtech.com,12.941734,77.633868,Koramangala,12:00,21:00,female,Sales,0,0,10
+EMP0179,Rajesh Patil,919522607583,rajesh.patil179@amrtech.com,12.884792,77.589743,Bannerghatta Road,22:00,07:00,male,Analytics,0,0,10
+EMP0180,Siddharth Thakur,918752844368,siddharth.thakur180@amrtech.com,12.911951,77.626729,Bommanahalli,16:00,01:00,male,Data,0,0,10
+EMP0181,Ganesh Pai,917426724858,ganesh.pai181@amrtech.com,13.015524,77.632394,Kalyan Nagar,16:00,01:00,male,Marketing,0,0,10
+EMP0182,Vijay Kulkarni,918184901787,vijay.kulkarni182@amrtech.com,13.06634,77.62485,Hennur,18:00,03:00,male,DevOps,0,0,10
+EMP0183,Manoj Malhotra,917910987546,manoj.malhotra183@amrtech.com,12.904492,77.598014,BTM Layout,19:00,04:00,male,Marketing,0,0,10
+EMP0184,Shruthi Das,917540838949,shruthi.das184@amrtech.com,12.990923,77.549353,Rajajinagar,20:00,05:00,female,Infrastructure,0,0,10
+EMP0185,Venkat Yadav,917927503999,venkat.yadav185@amrtech.com,12.918964,77.582565,JP Nagar,09:00,18:00,male,Security,0,0,10
+EMP0186,Shilpa Kumar,918190886387,shilpa.kumar186@amrtech.com,12.879269,77.60968,Bannerghatta Road,10:30,19:30,female,Security,0,0,10
+EMP0187,Ajay Pillai,919839220941,ajay.pillai187@amrtech.com,12.930985,77.60592,BTM Layout,11:00,20:00,male,Security,1,1,10
+EMP0188,Ganesh Yadav,918390587865,ganesh.yadav188@amrtech.com,12.984473,77.706208,Doddanekundi,22:00,07:00,male,Engineering,0,0,10
+EMP0189,Vikram Pillai,917272979685,vikram.pillai189@amrtech.com,12.979157,77.650114,CV Raman Nagar,18:00,03:00,male,Sales,0,0,10
+EMP0190,Arjun Tyagi,917951548935,arjun.tyagi190@amrtech.com,12.986305,77.67728,CV Raman Nagar,18:00,03:00,male,Design,0,0,10
+EMP0191,Vikram Hegde,918967277638,vikram.hegde191@amrtech.com,12.904069,77.62884,HSR Layout,17:00,02:00,male,Marketing,0,0,10
+EMP0192,Harish Shinde,919946766309,harish.shinde192@amrtech.com,12.973993,77.765748,Whitefield,20:00,05:00,male,QA,0,0,10
+EMP0193,Nisha Shetty,919612617557,nisha.shetty193@amrtech.com,12.939135,77.576668,Jayanagar,20:00,05:00,female,Product,0,0,10
+EMP0194,Mohan Ghosh,918396660850,mohan.ghosh194@amrtech.com,12.953964,77.715765,Marathahalli,07:30,16:30,male,HR,0,0,10
+EMP0195,Nagesh Shinde,917425968237,nagesh.shinde195@amrtech.com,12.924601,77.618021,BTM Layout,13:00,22:00,male,Infrastructure,0,0,10
+EMP0196,Tarun Tiwari,917923517027,tarun.tiwari196@amrtech.com,13.007282,77.572554,Sadashivanagar,09:00,18:00,male,HR,0,0,10
+EMP0197,Vinitha Kulkarni,918786661942,vinitha.kulkarni197@amrtech.com,12.927938,77.642236,HSR Layout,09:30,18:30,female,Analytics,0,0,10
+EMP0198,Murali Menon,919949873860,murali.menon198@amrtech.com,12.911564,77.579968,Bannerghatta Road,12:00,21:00,male,Legal,0,0,10
+EMP0199,Rashmi Naidu,918600506062,rashmi.naidu199@amrtech.com,13.039904,77.575797,Hebbal,20:00,05:00,female,Infrastructure,0,0,10
+EMP0200,Mohan Kamath,919877685081,mohan.kamath200@amrtech.com,13.022345,77.603079,RT Nagar,22:00,07:00,male,QA,0,0,10
+EMP0201,Varun Roy,917220959215,varun.roy201@amrtech.com,12.995576,77.582289,Sadashivanagar,12:00,21:00,male,Data,0,0,10
+EMP0202,Venkat Menon,919820660931,venkat.menon202@amrtech.com,12.852093,77.673031,Electronic City,22:00,07:00,male,Sales,0,0,10
+EMP0203,Murali Pillai,918196441373,murali.pillai203@amrtech.com,12.869862,77.621542,Bannerghatta Road,19:00,04:00,male,Design,0,0,10
+EMP0204,Tarun Thakur,919635277155,tarun.thakur204@amrtech.com,12.980142,77.719395,Marathahalli,10:30,19:30,male,Marketing,0,0,10
+EMP0205,Prakash Murthy,917124352982,prakash.murthy205@amrtech.com,12.99995,77.672738,KR Puram,09:00,18:00,male,Product,0,0,10
+EMP0206,Pradeep Kumar,917779130936,pradeep.kumar206@amrtech.com,12.902739,77.618005,Silk Board,09:30,18:30,male,Security,0,0,10
+EMP0207,Lavanya Srivastava,917131671246,lavanya.srivastava207@amrtech.com,13.049115,77.618068,Nagavara,09:00,18:00,female,QA,0,0,10
+EMP0208,Rakesh Patel,918589365925,rakesh.patel208@amrtech.com,12.969589,77.523984,Vijayanagar,10:00,19:00,male,Data,0,0,10
+EMP0209,Manoj Nair,917668210614,manoj.nair209@amrtech.com,12.942919,77.700818,Marathahalli,09:30,18:30,male,Product,0,0,10
+EMP0210,Nandini Malhotra,918821129578,nandini.malhotra210@amrtech.com,12.993046,77.702901,Hoodi,13:00,22:00,female,Sales,0,0,10
+EMP0211,Namitha Pillai,918482506118,namitha.pillai211@amrtech.com,12.979612,77.730682,Whitefield,00:00,09:00,female,HR,0,0,10
+EMP0212,Vikram Malhotra,918324651201,vikram.malhotra212@amrtech.com,12.908185,77.622314,HSR Layout,02:00,11:00,male,Engineering,0,0,10
+EMP0213,Usha Hegde,917907243029,usha.hegde213@amrtech.com,13.039197,77.577951,Hebbal,17:00,02:00,female,Infrastructure,0,0,10
+EMP0214,Priya Mathur,918849649210,priya.mathur214@amrtech.com,12.93093,77.599485,BTM Layout,08:00,17:00,female,Product,0,0,10
+EMP0215,Hema Malhotra,918521136431,hema.malhotra215@amrtech.com,12.968124,77.75389,Whitefield,07:00,16:00,female,QA,0,0,10
+EMP0216,Nikhil Rao,918344585158,nikhil.rao216@amrtech.com,12.883318,77.610878,Hulimavu,09:30,18:30,male,Design,0,0,10
+EMP0217,Mahesh Pillai,918739600515,mahesh.pillai217@amrtech.com,12.908686,77.57121,JP Nagar,08:00,17:00,male,Engineering,0,0,10
+EMP0218,Nikhil Bose,918554145481,nikhil.bose218@amrtech.com,12.922306,77.673665,Sarjapura Road,08:30,17:30,male,QA,0,0,10
+EMP0219,Harish Mishra,917337786687,harish.mishra219@amrtech.com,12.981814,77.646014,CV Raman Nagar,07:30,16:30,male,HR,0,0,10
+EMP0220,Padma Patel,917328046924,padma.patel220@amrtech.com,12.947921,77.557075,Basavanagudi,08:00,17:00,female,Support,0,0,10
+EMP0221,Padma Bhat,918507961865,padma.bhat221@amrtech.com,12.922788,77.59281,BTM Layout,07:00,16:00,female,Analytics,0,0,10
+EMP0222,Pooja Menon,918099375147,pooja.menon222@amrtech.com,12.853428,77.625499,Begur,08:30,17:30,female,DevOps,0,0,10
+EMP0223,Ravi Joshi,919697019445,ravi.joshi223@amrtech.com,12.946259,77.712013,Marathahalli,20:00,05:00,male,Sales,0,0,10
+EMP0224,Manjunath Dubey,919761628889,manjunath.dubey224@amrtech.com,12.894916,77.643043,Bommanahalli,08:00,17:00,male,Marketing,0,0,10
+EMP0225,Anand Menon,918888766939,anand.menon225@amrtech.com,12.994253,77.62132,Indiranagar,07:00,16:00,male,QA,0,0,10
+EMP0226,Krishna Nair,918511580323,krishna.nair226@amrtech.com,12.899555,77.598632,BTM Layout,12:00,21:00,male,Support,0,0,10
+EMP0227,Keerthi Swamy,917329557138,keerthi.swamy227@amrtech.com,12.85678,77.669523,Electronic City,09:00,18:00,female,Marketing,0,0,10
+EMP0228,Akash Deshpande,918987331439,akash.deshpande228@amrtech.com,12.930869,77.627751,Koramangala,08:30,17:30,male,Design,0,0,10
+EMP0229,Arjun Dubey,919799620568,arjun.dubey229@amrtech.com,12.981839,77.664974,CV Raman Nagar,09:30,18:30,male,DevOps,0,0,10
+EMP0230,Asha More,917444537179,asha.more230@amrtech.com,12.996338,77.651344,Indiranagar,07:30,16:30,female,Infrastructure,0,0,10
+EMP0231,Akash Kapoor,917741134891,akash.kapoor231@amrtech.com,12.899372,77.699728,Sarjapura Road,18:00,03:00,male,Engineering,0,0,10
+EMP0232,Vikram Thakur,917681809785,vikram.thakur232@amrtech.com,12.830674,77.65306,Electronic City,11:00,20:00,male,Finance,0,0,10
+EMP0233,Rakesh Chopra,919567900251,rakesh.chopra233@amrtech.com,12.976384,77.650117,CV Raman Nagar,19:00,04:00,male,Engineering,0,0,10
+EMP0234,Pooja Tiwari,919913617098,pooja.tiwari234@amrtech.com,13.081028,77.586867,Jakkur,08:30,17:30,female,HR,0,0,10
+EMP0235,Nagesh Menon,918431779064,nagesh.menon235@amrtech.com,12.994658,77.727065,Whitefield,12:00,21:00,male,QA,0,0,10
+EMP0236,Harshitha Bose,919843848856,harshitha.bose236@amrtech.com,12.93715,77.629951,Koramangala,19:00,04:00,female,HR,0,0,10
+EMP0237,Hema Deshpande,919763782498,hema.deshpande237@amrtech.com,12.898996,77.597028,BTM Layout,21:00,06:00,female,Infrastructure,0,0,10
+EMP0238,Karthik Chopra,919260842187,karthik.chopra238@amrtech.com,12.942286,77.739423,Varthur,14:00,23:00,male,QA,0,0,10
+EMP0239,Keerthi Hegde,917774223342,keerthi.hegde239@amrtech.com,12.928176,77.635651,HSR Layout,09:00,18:00,female,DevOps,0,0,10
+EMP0240,Anitha Menon,917331421524,anitha.menon240@amrtech.com,13.077848,77.579614,Yelahanka,16:00,01:00,female,Data,0,0,10
+EMP0241,Karthik Mishra,917162124225,karthik.mishra241@amrtech.com,12.964258,77.688167,Marathahalli,09:30,18:30,male,Marketing,0,0,10
+EMP0242,Swathi Menon,917696846464,swathi.menon242@amrtech.com,12.930004,77.632386,Koramangala,09:00,18:00,female,Product,0,0,10
+EMP0243,Kiran Roy,918879792991,kiran.roy243@amrtech.com,13.050246,77.647902,Hennur,22:00,07:00,male,Engineering,0,0,10
+EMP0244,Nandini Thakur,918223756141,nandini.thakur244@amrtech.com,12.960098,77.516247,Vijayanagar,08:30,17:30,female,Infrastructure,0,0,10
+EMP0245,Sunil Agarwal,917833293142,sunil.agarwal245@amrtech.com,12.982571,77.694818,KR Puram,12:00,21:00,male,Finance,0,0,10
+EMP0246,Tarun Swamy,918640129626,tarun.swamy246@amrtech.com,12.989236,77.625064,Indiranagar,07:00,16:00,male,Support,0,0,10
+EMP0247,Nagesh Iyer,918073755632,nagesh.iyer247@amrtech.com,12.97132,77.542536,Vijayanagar,09:30,18:30,male,Engineering,0,0,10
+EMP0248,Arun Ghosh,919215813941,arun.ghosh248@amrtech.com,12.946688,77.635279,Koramangala,15:00,00:00,male,Security,0,0,10
+EMP0249,Nandini Tyagi,917632857647,nandini.tyagi249@amrtech.com,12.938448,77.619495,Koramangala,07:00,16:00,female,Security,0,0,10
+EMP0250,Nandini Bhat,917114547603,nandini.bhat250@amrtech.com,12.984925,77.716209,Hoodi,10:00,19:00,female,HR,0,0,10
+EMP0251,Nisha Pai,917964386641,nisha.pai251@amrtech.com,12.913276,77.653818,HSR Layout,16:00,01:00,female,Engineering,0,0,10
+EMP0252,Rakesh Menon,917590985753,rakesh.menon252@amrtech.com,12.922364,77.628768,Silk Board,20:00,05:00,male,Engineering,0,0,10
+EMP0253,Deepak Banerjee,919014812671,deepak.banerjee253@amrtech.com,12.934819,77.614464,Koramangala,01:00,10:00,male,Sales,0,0,10
+EMP0254,Usha Menon,919357096258,usha.menon254@amrtech.com,13.010419,77.655401,Kalyan Nagar,22:00,07:00,female,Analytics,0,0,10
+EMP0255,Ganesh Hegde,917523334661,ganesh.hegde255@amrtech.com,12.914318,77.65552,HSR Layout,06:30,15:30,male,Engineering,0,0,10
+EMP0256,Ravi Pillai,919146750150,ravi.pillai256@amrtech.com,12.99992,77.592732,Sadashivanagar,01:00,10:00,male,Design,0,0,10
+EMP0257,Ashok Menon,918251003660,ashok.menon257@amrtech.com,13.026072,77.661034,Kalyan Nagar,20:00,05:00,male,HR,1,0,10
+EMP0258,Ajay Malhotra,919869961166,ajay.malhotra258@amrtech.com,12.991557,77.62228,Indiranagar,12:00,21:00,male,QA,0,0,10
+EMP0259,Rajesh Tyagi,919180222420,rajesh.tyagi259@amrtech.com,12.90294,77.59487,BTM Layout,15:00,00:00,male,Support,1,0,10
+EMP0260,Swathi Pai,918089419573,swathi.pai260@amrtech.com,12.93489,77.574676,Jayanagar,09:00,18:00,female,Analytics,1,0,10
+EMP0261,Roopa Malhotra,919698343112,roopa.malhotra261@amrtech.com,13.044466,77.617075,Nagavara,13:00,22:00,female,QA,0,0,10
+EMP0262,Kavitha Bhat,919345111169,kavitha.bhat262@amrtech.com,12.998235,77.699318,Mahadevapura,06:30,15:30,female,Finance,0,0,10
+EMP0263,Nikhil Bose,919055275742,nikhil.bose263@amrtech.com,12.876063,77.698735,Sarjapura Road,10:30,19:30,male,Marketing,0,0,10
+EMP0264,Nikhil Reddy,918260326267,nikhil.reddy264@amrtech.com,13.037756,77.665926,Kalyan Nagar,09:00,18:00,male,DevOps,0,0,10
+EMP0265,Sowmya Tyagi,918710359289,sowmya.tyagi265@amrtech.com,12.88147,77.609276,Hulimavu,13:00,22:00,female,Security,0,0,10
+EMP0266,Santosh Swamy,918533192415,santosh.swamy266@amrtech.com,12.9593,77.746804,Varthur,09:30,18:30,male,Security,0,0,10
+EMP0267,Rekha Pai,918876691885,rekha.pai267@amrtech.com,12.852127,77.652163,Electronic City,07:30,16:30,female,Legal,0,0,10
+EMP0268,Rakesh Joshi,919131176633,rakesh.joshi268@amrtech.com,12.915639,77.584838,Jayanagar,08:30,17:30,male,Analytics,0,0,10
+EMP0269,Manoj Roy,918823212172,manoj.roy269@amrtech.com,12.940872,77.779263,Whitefield,09:30,18:30,male,QA,0,0,10
+EMP0270,Archana Shetty,917440654676,archana.shetty270@amrtech.com,12.913486,77.57373,JP Nagar,00:00,09:00,female,QA,0,0,10
+EMP0271,Ashok Shinde,917715733827,ashok.shinde271@amrtech.com,12.850219,77.617033,Begur,20:00,05:00,male,Analytics,0,0,10
+EMP0272,Pradeep Thakur,918868055235,pradeep.thakur272@amrtech.com,13.025826,77.652083,Kalyan Nagar,08:00,17:00,male,Data,0,0,10
+EMP0273,Varsha Srivastava,918744659652,varsha.srivastava273@amrtech.com,12.894584,77.504137,Kengeri,13:00,22:00,female,Finance,0,0,10
+EMP0274,Divya Menon,919609505739,divya.menon274@amrtech.com,13.005634,77.681533,KR Puram,08:00,17:00,female,Marketing,0,0,10
+EMP0275,Padma Kapoor,918573368806,padma.kapoor275@amrtech.com,12.905312,77.620165,BTM Layout,09:00,18:00,female,Finance,0,0,10
+EMP0276,Manjunath More,918593280440,manjunath.more276@amrtech.com,12.997946,77.773027,Whitefield,22:00,07:00,male,Finance,0,0,10
+EMP0277,Keerthi Kulkarni,918350275186,keerthi.kulkarni277@amrtech.com,12.891695,77.476812,Kengeri,17:00,02:00,female,Marketing,0,0,10
+EMP0278,Sunita Mathur,919223699008,sunita.mathur278@amrtech.com,12.995617,77.589475,Sadashivanagar,08:00,17:00,female,HR,0,0,10
+EMP0279,Ashok More,917921572928,ashok.more279@amrtech.com,12.917931,77.613446,BTM Layout,12:00,21:00,male,Design,0,0,10
+EMP0280,Sanjay Iyer,917318051098,sanjay.iyer280@amrtech.com,12.977973,77.68918,Marathahalli,07:30,16:30,male,Sales,0,0,10
+EMP0281,Manjunath Shetty,919868350055,manjunath.shetty281@amrtech.com,13.011826,77.724485,Mahadevapura,18:00,03:00,male,Finance,0,0,10
+EMP0282,Sowmya Patel,919738900744,sowmya.patel282@amrtech.com,12.992034,77.538479,Rajajinagar,09:30,18:30,female,Product,0,0,10
+EMP0283,Lakshmi Iyer,918016774160,lakshmi.iyer283@amrtech.com,12.914429,77.60363,Jayanagar,10:30,19:30,female,Infrastructure,0,0,10
+EMP0284,Nikhil Tiwari,917557363168,nikhil.tiwari284@amrtech.com,12.953011,77.760996,Whitefield,07:00,16:00,male,Design,0,0,10
+EMP0285,Ashok Roy,919055850987,ashok.roy285@amrtech.com,12.897825,77.669301,Harlur,12:00,21:00,male,Support,0,0,10
+EMP0286,Deepak Shetty,919758823240,deepak.shetty286@amrtech.com,12.895434,77.65034,HSR Sec 5,11:00,20:00,male,QA,0,0,10
+EMP0287,Padma Tiwari,919747893988,padma.tiwari287@amrtech.com,12.948831,77.635207,Koramangala,14:00,23:00,female,Design,0,0,10
+EMP0288,Vijay Pillai,919225231724,vijay.pillai288@amrtech.com,12.911223,77.677501,Harlur,19:00,04:00,male,Product,0,0,10
+EMP0289,Praveen Bhat,919228649039,praveen.bhat289@amrtech.com,13.011404,77.583558,Sadashivanagar,17:00,02:00,male,Legal,0,0,10
+EMP0290,Hema Murthy,917537602307,hema.murthy290@amrtech.com,12.926835,77.653774,HSR Layout,06:30,15:30,female,Marketing,0,0,10
+EMP0291,Kiran Yadav,919493857758,kiran.yadav291@amrtech.com,12.888866,77.640054,HSR Sec 5,17:00,02:00,male,Product,0,0,10
+EMP0292,Rakesh Dubey,917176928180,rakesh.dubey292@amrtech.com,12.924319,77.652185,HSR Layout,10:30,19:30,male,Security,0,0,10
+EMP0293,Tarun Dubey,918136688451,tarun.dubey293@amrtech.com,12.957022,77.757016,Whitefield,01:00,10:00,male,Marketing,0,0,10
+EMP0294,Amit Mathur,919693648923,amit.mathur294@amrtech.com,12.976453,77.667924,CV Raman Nagar,11:00,20:00,male,Support,0,0,10
+EMP0295,Manjunath Kulkarni,918277468755,manjunath.kulkarni295@amrtech.com,12.870851,77.619397,Hulimavu,11:00,20:00,male,Sales,0,0,10
+EMP0296,Rohit Jain,917876272170,rohit.jain296@amrtech.com,13.004307,77.661774,Banaswadi,22:00,07:00,male,Finance,0,0,10
+EMP0297,Vignesh Bhat,918712474804,vignesh.bhat297@amrtech.com,12.980961,77.710294,Marathahalli,07:00,16:00,male,Product,0,0,10
+EMP0298,Saritha Jain,917526227599,saritha.jain298@amrtech.com,12.986727,77.623494,Indiranagar,12:00,21:00,female,Data,0,0,10
+EMP0299,Swathi Thakur,918795875043,swathi.thakur299@amrtech.com,12.93032,77.573813,Jayanagar,20:00,05:00,female,DevOps,0,0,10
+EMP0300,Shiva Roy,918343100352,shiva.roy300@amrtech.com,13.080631,77.630985,Thanisandra,07:30,16:30,male,DevOps,0,0,10
+EMP0301,Siddharth Hegde,919136189070,siddharth.hegde301@amrtech.com,12.906583,77.527585,Banashankari,09:00,18:00,male,Engineering,0,0,10
+EMP0302,Ganesh Verma,919505443885,ganesh.verma302@amrtech.com,13.046898,77.605065,Hebbal,10:00,19:00,male,Finance,0,0,10
+EMP0303,Suresh Chopra,919021155136,suresh.chopra303@amrtech.com,12.953096,77.621843,Koramangala,10:00,19:00,male,Data,0,0,10
+EMP0304,Ramesh Roy,918571002995,ramesh.roy304@amrtech.com,12.923392,77.646647,HSR Layout,08:00,17:00,male,Infrastructure,0,0,10
+EMP0305,Hema Singh,918557027753,hema.singh305@amrtech.com,12.968125,77.708626,Marathahalli,08:30,17:30,female,Support,0,0,10
+EMP0306,Mohan Murthy,919676802207,mohan.murthy306@amrtech.com,13.014438,77.645564,Kalyan Nagar,00:00,09:00,male,Marketing,0,0,10
+EMP0307,Keerthi Kamath,919395869480,keerthi.kamath307@amrtech.com,12.849156,77.656928,Electronic City,08:30,17:30,female,Finance,0,0,10
+EMP0308,Akash Reddy,917194576436,akash.reddy308@amrtech.com,13.076373,77.615764,Jakkur,08:30,17:30,male,Engineering,0,0,10
+EMP0309,Nikhil Menon,919603869092,nikhil.menon309@amrtech.com,12.899721,77.61556,BTM Layout,09:00,18:00,male,Legal,0,0,10
+EMP0310,Kiran Kulkarni,919647849438,kiran.kulkarni310@amrtech.com,12.89866,77.70341,Sarjapura Road,08:00,17:00,male,Analytics,0,0,10
+EMP0311,Akash Pandey,919103875358,akash.pandey311@amrtech.com,12.91383,77.693546,Sarjapura Road,20:00,05:00,male,Analytics,0,0,10
+EMP0312,Shruthi Chopra,917470748124,shruthi.chopra312@amrtech.com,12.930649,77.53195,Banashankari,06:30,15:30,female,HR,0,0,10
+EMP0313,Prakash Srivastava,917114448659,prakash.srivastava313@amrtech.com,13.024199,77.606675,RT Nagar,10:00,19:00,male,Design,0,0,10
+EMP0314,Tarun Yadav,919480920839,tarun.yadav314@amrtech.com,12.940359,77.710178,Marathahalli,09:30,18:30,male,DevOps,0,0,10
+EMP0315,Akshitha Roy,919661745020,akshitha.roy315@amrtech.com,12.916297,77.594412,BTM Layout,12:00,21:00,female,Infrastructure,0,0,10
+EMP0316,Suresh Dubey,917471997674,suresh.dubey316@amrtech.com,12.945912,77.617673,Koramangala,10:00,19:00,male,DevOps,1,0,10
+EMP0317,Smitha Verma,918762557538,smitha.verma317@amrtech.com,12.944147,77.74355,Whitefield,10:00,19:00,female,Support,0,0,10
+EMP0318,Karthik Roy,917267496095,karthik.roy318@amrtech.com,12.994583,77.704749,KR Puram,20:00,05:00,male,Analytics,0,0,10
+EMP0319,Varsha Agarwal,919256907178,varsha.agarwal319@amrtech.com,12.868426,77.609298,Hulimavu,07:00,16:00,female,HR,0,0,10
+EMP0320,Rakesh Pandey,918521651018,rakesh.pandey320@amrtech.com,12.93412,77.59723,BTM Layout,10:30,19:30,male,Marketing,0,0,10
+EMP0321,Prakash Prasad,919620258967,prakash.prasad321@amrtech.com,13.015123,77.697982,KR Puram,06:30,15:30,male,Sales,0,0,10
+EMP0322,Praveen Hegde,918241263320,praveen.hegde322@amrtech.com,12.979108,77.624315,Indiranagar,09:00,18:00,male,Analytics,0,0,10
+EMP0323,Pavithra Tiwari,918174491176,pavithra.tiwari323@amrtech.com,12.944515,77.743815,Whitefield,07:30,16:30,female,Data,0,0,10
+EMP0324,Sneha Bhat,917629110165,sneha.bhat324@amrtech.com,13.059636,77.653926,Hennur,08:00,17:00,female,Data,0,0,10
+EMP0325,Nandini Kapoor,918101418477,nandini.kapoor325@amrtech.com,12.895783,77.644357,HSR Layout,15:00,00:00,female,Analytics,0,0,10
+EMP0326,Mohan Bose,918166605339,mohan.bose326@amrtech.com,12.995973,77.723118,Whitefield,11:00,20:00,male,Product,0,0,10
+EMP0327,Asha Malhotra,919280805846,asha.malhotra327@amrtech.com,13.017129,77.586423,Sadashivanagar,18:00,03:00,female,DevOps,0,0,10
+EMP0328,Ashok Agarwal,917431837075,ashok.agarwal328@amrtech.com,12.938852,77.575325,Jayanagar,21:00,06:00,male,Marketing,0,1,10
+EMP0329,Kiran Patil,919804153202,kiran.patil329@amrtech.com,13.045423,77.621883,Nagavara,13:00,22:00,male,Legal,0,0,10
+EMP0330,Shreyas Swamy,918379404786,shreyas.swamy330@amrtech.com,13.112079,77.575381,Yelahanka,07:00,16:00,male,Data,0,0,10
+EMP0331,Geeta Gupta,919298461504,geeta.gupta331@amrtech.com,12.922944,77.637884,Koramangala,08:00,17:00,female,Analytics,0,0,10
+EMP0332,Ajay Patil,917755006725,ajay.patil332@amrtech.com,13.052823,77.606013,Thanisandra,18:00,03:00,male,Legal,0,0,10
+EMP0333,Siddharth Joshi,918243251189,siddharth.joshi333@amrtech.com,12.989928,77.557215,Rajajinagar,16:00,01:00,male,Legal,0,0,10
+EMP0334,Rakesh Swamy,918951414407,rakesh.swamy334@amrtech.com,12.934468,77.627193,BTM Layout,13:00,22:00,male,Marketing,0,0,10
+EMP0335,Akash Jain,918171826349,akash.jain335@amrtech.com,12.918809,77.621788,HSR Layout,06:30,15:30,male,DevOps,0,0,10
+EMP0336,Suresh Prasad,917799718923,suresh.prasad336@amrtech.com,12.933854,77.637758,Koramangala,16:00,01:00,male,Engineering,0,0,10
+EMP0337,Shreyas Singh,917753744909,shreyas.singh337@amrtech.com,12.96852,77.528837,Vijayanagar,09:00,18:00,male,Design,0,0,10
+EMP0338,Akash Shetty,917372535899,akash.shetty338@amrtech.com,13.061604,77.614681,Jakkur,12:00,21:00,male,HR,0,0,10
+EMP0339,Bhavana Das,917029335155,bhavana.das339@amrtech.com,12.851758,77.6596,Electronic City,20:00,05:00,female,Data,0,0,10
+EMP0340,Shruthi Hegde,919501649877,shruthi.hegde340@amrtech.com,12.977182,77.711966,Doddanekundi,12:00,21:00,female,Analytics,0,0,10
+EMP0341,Saritha Nair,919868119543,saritha.nair341@amrtech.com,12.987584,77.704427,Hoodi,13:00,22:00,female,QA,0,0,10
+EMP0342,Ashok Mukherjee,918335640103,ashok.mukherjee342@amrtech.com,12.956763,77.543633,Vijayanagar,21:00,06:00,male,Analytics,0,0,10
+EMP0343,Tejaswini Gupta,917941150163,tejaswini.gupta343@amrtech.com,12.901102,77.657756,HSR Layout,08:00,17:00,female,Product,0,0,10
+EMP0344,Murali Patil,919358944233,murali.patil344@amrtech.com,12.897722,77.6609,Harlur,20:00,05:00,male,Legal,0,0,10
+EMP0345,Venkat Banerjee,918062855922,venkat.banerjee345@amrtech.com,12.845445,77.655777,Electronic City,12:00,21:00,male,Marketing,0,0,10
+EMP0346,Nandini Mishra,918553854176,nandini.mishra346@amrtech.com,12.907243,77.657676,HSR Layout,08:30,17:30,female,QA,0,0,10
+EMP0347,Akash Singh,919459734963,akash.singh347@amrtech.com,12.983008,77.565939,Rajajinagar,07:30,16:30,male,Support,0,0,10
+EMP0348,Sanjay Chopra,917882192670,sanjay.chopra348@amrtech.com,13.008336,77.647498,Banaswadi,07:00,16:00,male,Analytics,0,0,10
+EMP0349,Vijay Jain,917566696611,vijay.jain349@amrtech.com,12.912391,77.63238,HSR Layout,19:00,04:00,male,Support,0,0,10
+EMP0350,Manjunath Hegde,917093503397,manjunath.hegde350@amrtech.com,12.837461,77.663514,Electronic City,15:00,00:00,male,HR,0,1,10
+EMP0351,Suma Reddy,918819766421,suma.reddy351@amrtech.com,12.898305,77.620367,HSR Layout,16:00,01:00,female,Finance,0,0,10
+EMP0352,Suma Agarwal,917136300252,suma.agarwal352@amrtech.com,12.988985,77.568767,Rajajinagar,18:00,03:00,female,Data,0,0,10
+EMP0353,Vignesh Kapoor,918805440796,vignesh.kapoor353@amrtech.com,13.067504,77.627757,Hennur,07:30,16:30,male,Finance,0,0,10
+EMP0354,Satish Deshpande,917344671094,satish.deshpande354@amrtech.com,12.919255,77.625622,Koramangala,22:00,07:00,male,Marketing,0,0,10
+EMP0355,Pavithra Pillai,917766538381,pavithra.pillai355@amrtech.com,12.947127,77.747132,Whitefield,22:00,07:00,female,Support,0,0,10
+EMP0356,Rahul Banerjee,917097647459,rahul.banerjee356@amrtech.com,12.978689,77.622463,Indiranagar,07:30,16:30,male,Data,0,0,10
+EMP0357,Satish Gupta,918063056115,satish.gupta357@amrtech.com,13.098605,77.580198,Jakkur,00:00,09:00,male,Sales,0,0,10
+EMP0358,Vignesh Banerjee,917484664056,vignesh.banerjee358@amrtech.com,12.998345,77.661471,CV Raman Nagar,10:30,19:30,male,Engineering,0,0,10
+EMP0359,Amit Das,917885113834,amit.das359@amrtech.com,13.042342,77.581145,Hebbal,06:30,15:30,male,QA,0,0,10
+EMP0360,Ashok Nair,918051125170,ashok.nair360@amrtech.com,12.986587,77.628874,Indiranagar,14:00,23:00,male,Analytics,0,0,10
+EMP0361,Shreyas Mukherjee,917242425303,shreyas.mukherjee361@amrtech.com,12.99538,77.663214,Banaswadi,09:30,18:30,male,Product,0,0,10
+EMP0362,Vignesh Dubey,918369680934,vignesh.dubey362@amrtech.com,12.883857,77.689631,Sarjapura Road,19:00,04:00,male,Design,0,0,10
+EMP0363,Sowmya Menon,919835590759,sowmya.menon363@amrtech.com,13.033597,77.647898,Kalyan Nagar,13:00,22:00,female,Support,0,0,10
+EMP0364,Parvathi Chatterjee,917752191321,parvathi.chatterjee364@amrtech.com,12.90353,77.656519,Sarjapura Road,22:00,07:00,female,Marketing,0,0,10
+EMP0365,Pavithra Kapoor,919883394191,pavithra.kapoor365@amrtech.com,13.009854,77.560764,Malleshwaram,14:00,23:00,female,HR,0,0,10
+EMP0366,Naveen Hegde,918616884203,naveen.hegde366@amrtech.com,12.912349,77.569264,JP Nagar,14:00,23:00,male,Product,0,0,10
+EMP0367,Sunil Ghosh,917619986018,sunil.ghosh367@amrtech.com,12.885411,77.505859,Kengeri,09:30,18:30,male,Infrastructure,0,0,10
+EMP0368,Girish Tiwari,919276297510,girish.tiwari368@amrtech.com,12.914119,77.683351,Sarjapura Road,16:00,01:00,male,Product,0,0,10
+EMP0369,Nisha More,918593765711,nisha.more369@amrtech.com,12.933782,77.727389,Varthur,14:00,23:00,female,QA,0,0,10
+EMP0370,Swathi Chopra,919598323977,swathi.chopra370@amrtech.com,12.925469,77.631934,Silk Board,09:30,18:30,female,Design,0,0,10
+EMP0371,Krishna Roy,919883858045,krishna.roy371@amrtech.com,12.906206,77.624335,Silk Board,06:30,15:30,male,Support,0,0,10
+EMP0372,Sunil Kumar,917909707455,sunil.kumar372@amrtech.com,12.973058,77.636647,Indiranagar,15:00,00:00,male,Legal,0,0,10
+EMP0373,Shreyas Agarwal,918041929790,shreyas.agarwal373@amrtech.com,12.904248,77.574502,JP Nagar,09:00,18:00,male,Analytics,0,0,10
+EMP0374,Mohan Shetty,918215730003,mohan.shetty374@amrtech.com,12.901235,77.613824,BTM Layout,14:00,23:00,male,HR,0,0,10
+EMP0375,Keerthi Tyagi,919135789708,keerthi.tyagi375@amrtech.com,12.983786,77.658772,CV Raman Nagar,20:00,05:00,female,Sales,0,0,10
+EMP0376,Anand Verma,918592165525,anand.verma376@amrtech.com,13.099459,77.572582,Yelahanka,09:00,18:00,male,Finance,0,0,10
+EMP0377,Meera Sharma,918120016279,meera.sharma377@amrtech.com,12.902253,77.588207,JP Nagar,10:30,19:30,female,Support,0,0,10
+EMP0378,Naveen Singh,918416760621,naveen.singh378@amrtech.com,13.018244,77.710649,KR Puram,16:00,01:00,male,DevOps,0,0,10
+EMP0379,Suresh Chopra,918449827559,suresh.chopra379@amrtech.com,12.992656,77.646048,Banaswadi,06:30,15:30,male,Data,0,0,10
+EMP0380,Karthik Mathur,918979245480,karthik.mathur380@amrtech.com,13.005921,77.544739,Rajajinagar,22:00,07:00,male,Product,0,0,10
+EMP0381,Savitha Mathur,917790479137,savitha.mathur381@amrtech.com,12.995866,77.741097,Whitefield,07:00,16:00,female,Legal,0,0,10
+EMP0382,Vikram Reddy,917319246679,vikram.reddy382@amrtech.com,13.024298,77.587534,Hebbal,09:00,18:00,male,Security,0,0,10
+EMP0383,Shankar Gupta,917291920078,shankar.gupta383@amrtech.com,12.918775,77.617339,Silk Board,12:00,21:00,male,Analytics,0,0,10
+EMP0384,Vijay Thakur,919739023440,vijay.thakur384@amrtech.com,12.934014,77.570988,Basavanagudi,07:30,16:30,male,Marketing,0,0,10
+EMP0385,Amit Kumar,919285835206,amit.kumar385@amrtech.com,12.918845,77.626158,HSR Layout,10:30,19:30,male,Support,0,1,10
+EMP0386,Rajesh Swamy,917073626894,rajesh.swamy386@amrtech.com,12.994206,77.582019,Sadashivanagar,08:30,17:30,male,Support,0,0,10
+EMP0387,Ajay Naidu,917413665007,ajay.naidu387@amrtech.com,13.009408,77.668016,Banaswadi,11:00,20:00,male,Support,0,0,10
+EMP0388,Pradeep Murthy,918704657157,pradeep.murthy388@amrtech.com,12.977789,77.777084,Whitefield,12:00,21:00,male,QA,0,0,10
+EMP0389,Prakash Gupta,918288381269,prakash.gupta389@amrtech.com,12.911526,77.636842,HSR Sec 5,08:00,17:00,male,Marketing,0,0,10
+EMP0390,Suresh Banerjee,917136083924,suresh.banerjee390@amrtech.com,13.000551,77.711993,KR Puram,21:00,06:00,male,QA,0,0,10
+EMP0391,Shankar Kumar,917736086849,shankar.kumar391@amrtech.com,12.913422,77.606143,Jayanagar,08:30,17:30,male,QA,0,0,10
+EMP0392,Shiva Naidu,919268426402,shiva.naidu392@amrtech.com,12.897712,77.650026,HSR Sec 5,07:00,16:00,male,Legal,0,0,10
+EMP0393,Shiva Agarwal,918164344392,shiva.agarwal393@amrtech.com,12.983364,77.666218,CV Raman Nagar,08:00,17:00,male,Engineering,0,0,10
+EMP0394,Savitha Dubey,919826557688,savitha.dubey394@amrtech.com,12.986012,77.52367,Vijayanagar,07:00,16:00,female,Engineering,0,0,10
+EMP0395,Usha Yadav,917619298045,usha.yadav395@amrtech.com,12.978318,77.756426,Whitefield,11:00,20:00,female,Infrastructure,0,0,10
+EMP0396,Sunil Patel,919422182038,sunil.patel396@amrtech.com,12.912673,77.613501,BTM Layout,10:30,19:30,male,DevOps,0,0,10
+EMP0397,Rajesh Kamath,918648606935,rajesh.kamath397@amrtech.com,13.065458,77.607806,Jakkur,09:30,18:30,male,Infrastructure,0,0,10
+EMP0398,Manoj Tyagi,918485455239,manoj.tyagi398@amrtech.com,12.851528,77.665773,Electronic City,02:00,11:00,male,Engineering,0,0,10
+EMP0399,Shilpa Mukherjee,919636531097,shilpa.mukherjee399@amrtech.com,12.939305,77.712117,Marathahalli,12:00,21:00,female,Design,0,0,10
+EMP0400,Sindhu More,919107125807,sindhu.more400@amrtech.com,12.920059,77.609584,Koramangala,21:00,06:00,female,DevOps,0,0,10
+EMP0401,Manjunath Yadav,919837564236,manjunath.yadav401@amrtech.com,12.904535,77.627966,HSR Layout,09:00,18:00,male,HR,0,0,10
+EMP0402,Ashok Rao,917352350576,ashok.rao402@amrtech.com,12.970944,77.724057,Whitefield,18:00,03:00,male,Data,0,0,10
+EMP0403,Karthik Deshpande,918360122653,karthik.deshpande403@amrtech.com,12.91804,77.623783,BTM Layout,13:00,22:00,male,Finance,0,1,10
+EMP0404,Keerthi Banerjee,918158638062,keerthi.banerjee404@amrtech.com,13.091717,77.58795,Yelahanka,14:00,23:00,female,QA,0,0,10
+EMP0405,Mohan Tyagi,918752536389,mohan.tyagi405@amrtech.com,12.916092,77.484889,Kengeri,16:00,01:00,male,QA,1,0,10
+EMP0406,Shilpa Shetty,918654584280,shilpa.shetty406@amrtech.com,12.867207,77.600415,Bannerghatta Road,00:00,09:00,female,Engineering,0,0,10
+EMP0407,Hema Das,919456551333,hema.das407@amrtech.com,12.9192,77.626937,HSR Layout,11:00,20:00,female,Support,0,0,10
+EMP0408,Sowmya Murthy,919117951204,sowmya.murthy408@amrtech.com,12.956619,77.713708,Marathahalli,09:00,18:00,female,Product,0,0,10
+EMP0409,Rohit Rao,918551019709,rohit.rao409@amrtech.com,13.001818,77.572087,Rajajinagar,08:30,17:30,male,Data,0,0,10
+EMP0410,Prasad Singh,918966500767,prasad.singh410@amrtech.com,12.892397,77.604699,JP Nagar,22:00,07:00,male,QA,0,1,10
+EMP0411,Prasad Deshpande,918415370893,prasad.deshpande411@amrtech.com,13.046313,77.624354,Nagavara,13:00,22:00,male,Sales,0,0,10
+EMP0412,Nagesh Iyer,918290359719,nagesh.iyer412@amrtech.com,12.971864,77.682286,Marathahalli,19:00,04:00,male,Finance,0,0,10
+EMP0413,Ajay Kulkarni,918370685826,ajay.kulkarni413@amrtech.com,12.872515,77.603302,Begur,09:00,18:00,male,Data,0,0,10
+EMP0414,Ganesh Shetty,918615145225,ganesh.shetty414@amrtech.com,12.930165,77.609655,Koramangala,22:00,07:00,male,Data,0,0,10
+EMP0415,Geeta Singh,919543595727,geeta.singh415@amrtech.com,13.026999,77.619891,Nagavara,10:00,19:00,female,Support,0,0,10
+EMP0416,Roopa Jain,917900432998,roopa.jain416@amrtech.com,13.005784,77.71597,KR Puram,10:30,19:30,female,Sales,0,0,10
+EMP0417,Anusha Chopra,919144490990,anusha.chopra417@amrtech.com,12.925571,77.467426,Kengeri,22:00,07:00,female,Product,0,0,10
+EMP0418,Ashok Shinde,918619163247,ashok.shinde418@amrtech.com,12.974972,77.694931,Marathahalli,20:00,05:00,male,QA,0,0,10
+EMP0419,Rajesh Tyagi,919970866955,rajesh.tyagi419@amrtech.com,12.915296,77.694502,Sarjapura Road,09:00,18:00,male,HR,0,0,10
+EMP0420,Savitha Chauhan,919740963777,savitha.chauhan420@amrtech.com,12.963979,77.730411,Whitefield,15:00,00:00,female,Legal,0,0,10
+EMP0421,Pradeep Patel,919778843173,pradeep.patel421@amrtech.com,12.945927,77.600003,Jayanagar,19:00,04:00,male,Design,0,0,10
+EMP0422,Harish Banerjee,918424196985,harish.banerjee422@amrtech.com,12.977201,77.722038,Marathahalli,10:00,19:00,male,Infrastructure,0,1,10
+EMP0423,Namitha Chatterjee,919228219449,namitha.chatterjee423@amrtech.com,13.01824,77.678742,KR Puram,10:30,19:30,female,Support,0,0,10
+EMP0424,Harish Jain,919918668580,harish.jain424@amrtech.com,12.892155,77.579701,JP Nagar,07:00,16:00,male,Design,0,0,10
+EMP0425,Rohit Naidu,918268871731,rohit.naidu425@amrtech.com,12.94791,77.777787,Whitefield,11:00,20:00,male,HR,0,0,10
+EMP0426,Vignesh Menon,918496060167,vignesh.menon426@amrtech.com,13.00757,77.650225,Banaswadi,10:30,19:30,male,Data,0,0,10
+EMP0427,Pradeep Agarwal,917419287737,pradeep.agarwal427@amrtech.com,12.83317,77.664225,Electronic City,08:00,17:00,male,Sales,0,0,10
+EMP0428,Kavitha Ghosh,917494287462,kavitha.ghosh428@amrtech.com,12.990507,77.650573,CV Raman Nagar,07:00,16:00,female,Engineering,0,0,10
+EMP0429,Kiran Chatterjee,918047598131,kiran.chatterjee429@amrtech.com,12.883553,77.594094,Hulimavu,02:00,11:00,male,Support,0,0,10
+EMP0430,Nikhil Gupta,918739665472,nikhil.gupta430@amrtech.com,12.981502,77.779021,Whitefield,08:30,17:30,male,Marketing,0,0,10
+EMP0431,Amit Chatterjee,919637569206,amit.chatterjee431@amrtech.com,12.940169,77.691064,Marathahalli,07:00,16:00,male,Legal,0,0,10
+EMP0432,Ashok Verma,917883837629,ashok.verma432@amrtech.com,12.992869,77.580283,Sadashivanagar,02:00,11:00,male,Data,0,0,10
+EMP0433,Pooja Pandey,917802986386,pooja.pandey433@amrtech.com,12.921057,77.617188,Silk Board,13:00,22:00,female,Finance,0,0,10
+EMP0434,Chandana Mishra,919744950470,chandana.mishra434@amrtech.com,13.096804,77.577836,Yelahanka,21:00,06:00,female,Finance,0,0,10
+EMP0435,Pradeep Bhat,918966496239,pradeep.bhat435@amrtech.com,12.873931,77.590688,Bannerghatta Road,09:30,18:30,male,Design,0,0,10
+EMP0436,Prasad Yadav,917364006941,prasad.yadav436@amrtech.com,12.905008,77.646079,Bommanahalli,06:30,15:30,male,Marketing,0,0,10
+EMP0437,Sunita Pai,919978287288,sunita.pai437@amrtech.com,12.84444,77.645576,Electronic City,08:30,17:30,female,Product,0,0,10
+EMP0438,Swathi Shinde,917797806061,swathi.shinde438@amrtech.com,12.911084,77.548112,Banashankari,08:00,17:00,female,Sales,0,0,10
+EMP0439,Ajay Tiwari,917716681967,ajay.tiwari439@amrtech.com,12.954272,77.778552,Whitefield,18:00,03:00,male,Sales,0,0,10
+EMP0440,Prasad Nair,918542061491,prasad.nair440@amrtech.com,13.009563,77.642951,Banaswadi,11:00,20:00,male,Engineering,0,0,10
+EMP0441,Mohan Tyagi,919804913277,mohan.tyagi441@amrtech.com,12.906418,77.577204,Bannerghatta Road,10:00,19:00,male,Sales,0,0,10
+EMP0442,Arjun Mathur,917718348264,arjun.mathur442@amrtech.com,12.904587,77.648394,HSR Layout,10:00,19:00,male,QA,0,0,10
+EMP0443,Kavitha Murthy,917965695131,kavitha.murthy443@amrtech.com,12.902079,77.583378,JP Nagar,18:00,03:00,female,Support,0,0,10
+EMP0444,Tarun Mukherjee,919127354612,tarun.mukherjee444@amrtech.com,13.011813,77.721476,Mahadevapura,09:00,18:00,male,Support,0,0,10
+EMP0445,Savitha Pai,919328058564,savitha.pai445@amrtech.com,13.001254,77.562168,Malleshwaram,19:00,04:00,female,Security,0,0,10
+EMP0446,Venkat Shinde,917439875261,venkat.shinde446@amrtech.com,12.993906,77.747689,Whitefield,13:00,22:00,male,Analytics,0,0,10
+EMP0447,Kavitha More,918128782794,kavitha.more447@amrtech.com,13.005805,77.560467,Rajajinagar,13:00,22:00,female,Finance,0,0,10
+EMP0448,Sanjay Mukherjee,918017675569,sanjay.mukherjee448@amrtech.com,12.970904,77.72901,Whitefield,16:00,01:00,male,DevOps,0,0,10
+EMP0449,Vani Thakur,919717729159,vani.thakur449@amrtech.com,13.109511,77.573384,Yelahanka,07:00,16:00,female,HR,0,0,10
+EMP0450,Usha Nair,919448450685,usha.nair450@amrtech.com,12.926795,77.558665,Basavanagudi,06:30,15:30,female,Finance,0,0,10
+EMP0451,Vani Swamy,918242676804,vani.swamy451@amrtech.com,13.01855,77.651717,Banaswadi,08:30,17:30,female,Design,0,0,10
+EMP0452,Manjunath Naidu,917582349911,manjunath.naidu452@amrtech.com,12.937085,77.6009,Jayanagar,08:00,17:00,male,Infrastructure,0,0,10
+EMP0453,Suresh Iyer,917569902893,suresh.iyer453@amrtech.com,12.895536,77.645312,HSR Layout,17:00,02:00,male,DevOps,0,0,10
+EMP0454,Madhuri Kulkarni,919102209245,madhuri.kulkarni454@amrtech.com,12.917954,77.609458,Koramangala,00:00,09:00,female,Product,0,0,10
+EMP0455,Arjun Rao,919721410516,arjun.rao455@amrtech.com,12.989169,77.645787,Indiranagar,09:00,18:00,male,Infrastructure,0,0,10
+EMP0456,Dinesh Bose,918585148616,dinesh.bose456@amrtech.com,12.90297,77.61424,BTM Layout,18:00,03:00,male,Sales,0,0,10
+EMP0457,Padma Roy,917400040376,padma.roy457@amrtech.com,12.986191,77.64661,CV Raman Nagar,00:00,09:00,female,Analytics,0,0,10
+EMP0458,Ravi Pandey,918708176663,ravi.pandey458@amrtech.com,12.857542,77.637279,Begur,12:00,21:00,male,DevOps,0,0,10
+EMP0459,Anand Swamy,918450647350,anand.swamy459@amrtech.com,13.062215,77.654418,Hennur,14:00,23:00,male,Support,0,0,10
+EMP0460,Rakesh Chopra,917207916194,rakesh.chopra460@amrtech.com,12.951013,77.722304,Marathahalli,08:00,17:00,male,Engineering,0,0,10
+EMP0461,Sanjay Patel,918895308730,sanjay.patel461@amrtech.com,12.922011,77.591134,Jayanagar,12:00,21:00,male,Sales,1,0,10
+EMP0462,Smitha Iyer,919791716713,smitha.iyer462@amrtech.com,13.017665,77.634374,Kalyan Nagar,08:00,17:00,female,Data,0,0,10
+EMP0463,Harshitha Pai,918075413763,harshitha.pai463@amrtech.com,12.999432,77.701436,Mahadevapura,19:00,04:00,female,QA,0,0,10
+EMP0464,Sneha Srivastava,918312152192,sneha.srivastava464@amrtech.com,12.917326,77.700946,Sarjapura Road,08:30,17:30,female,Analytics,0,0,10
+EMP0465,Ashok Naidu,917004665657,ashok.naidu465@amrtech.com,12.924022,77.56038,Banashankari,16:00,01:00,male,DevOps,0,0,10
+EMP0466,Madhuri More,917039887139,madhuri.more466@amrtech.com,12.890622,77.598387,Hulimavu,11:00,20:00,female,Engineering,0,0,10
+EMP0467,Varun Bose,917567687951,varun.bose467@amrtech.com,13.097496,77.581727,Jakkur,08:00,17:00,male,Sales,0,0,10
+EMP0468,Arun Naidu,918345834347,arun.naidu468@amrtech.com,12.970399,77.716789,Marathahalli,08:00,17:00,male,Finance,0,0,10
+EMP0469,Shreyas Iyer,919755548556,shreyas.iyer469@amrtech.com,13.049991,77.607243,Hebbal,11:00,20:00,male,Marketing,0,0,10
+EMP0470,Harshitha Patel,918890212621,harshitha.patel470@amrtech.com,13.051668,77.631792,Hennur,11:00,20:00,female,Finance,0,0,10
+EMP0471,Anusha Thakur,919948779260,anusha.thakur471@amrtech.com,13.01694,77.575906,Malleshwaram,17:00,02:00,female,Sales,0,0,10
+EMP0472,Girija Pillai,919532200677,girija.pillai472@amrtech.com,12.910062,77.619273,HSR Layout,08:30,17:30,female,Analytics,0,0,10
+EMP0473,Anitha Das,918189567020,anitha.das473@amrtech.com,12.959905,77.55967,Basavanagudi,09:30,18:30,female,Marketing,0,0,10
+EMP0474,Nagesh Swamy,919965572185,nagesh.swamy474@amrtech.com,12.908721,77.624653,Silk Board,16:00,01:00,male,Engineering,0,0,10
+EMP0475,Pratibha Chauhan,919188382776,pratibha.chauhan475@amrtech.com,12.989401,77.687769,KR Puram,18:00,03:00,female,DevOps,0,0,10
+EMP0476,Saritha Mathur,918657365938,saritha.mathur476@amrtech.com,13.016188,77.632996,Nagavara,06:30,15:30,female,QA,0,0,10
+EMP0477,Priya Pai,918359239702,priya.pai477@amrtech.com,12.913699,77.565023,Banashankari,09:00,18:00,female,Product,0,0,10
+EMP0478,Rajesh Chopra,917742042844,rajesh.chopra478@amrtech.com,12.964356,77.633024,Indiranagar,20:00,05:00,male,Infrastructure,0,0,10
+EMP0479,Parvathi Rao,917059242317,parvathi.rao479@amrtech.com,12.901415,77.479431,Kengeri,16:00,01:00,female,Data,0,0,10
+EMP0480,Harish Tyagi,918230455714,harish.tyagi480@amrtech.com,12.997322,77.705661,Mahadevapura,09:30,18:30,male,Marketing,0,0,10
+EMP0481,Harish Gowda,919751086697,harish.gowda481@amrtech.com,12.991097,77.583588,Sadashivanagar,09:00,18:00,male,Support,0,0,10
+EMP0482,Nisha Tyagi,917872726570,nisha.tyagi482@amrtech.com,12.850348,77.623175,Begur,10:00,19:00,female,Infrastructure,0,0,10
+EMP0483,Shreyas Kapoor,919925111890,shreyas.kapoor483@amrtech.com,12.969435,77.665979,CV Raman Nagar,11:00,20:00,male,Marketing,0,0,10
+EMP0484,Ganesh Nair,918050032570,ganesh.nair484@amrtech.com,13.037726,77.629953,Nagavara,18:00,03:00,male,QA,0,0,10
+EMP0485,Vijay Hegde,919860790008,vijay.hegde485@amrtech.com,12.946902,77.624437,Koramangala,07:00,16:00,male,Analytics,0,0,10
+EMP0486,Anitha Bose,917048750473,anitha.bose486@amrtech.com,12.959854,77.767094,Whitefield,15:00,00:00,female,Product,0,0,10
+EMP0487,Vignesh Prasad,917717100421,vignesh.prasad487@amrtech.com,12.865622,77.617847,Begur,07:30,16:30,male,Finance,0,0,10
+EMP0488,Rekha Mukherjee,917126084156,rekha.mukherjee488@amrtech.com,12.975761,77.624344,Indiranagar,08:00,17:00,female,Finance,0,0,10
+EMP0489,Vani Dubey,919695232998,vani.dubey489@amrtech.com,13.016783,77.719917,KR Puram,22:00,07:00,female,QA,0,0,10
+EMP0490,Geeta Patel,918579206999,geeta.patel490@amrtech.com,12.982265,77.668002,CV Raman Nagar,18:00,03:00,female,Product,0,0,10
+EMP0491,Vignesh Pillai,917980989514,vignesh.pillai491@amrtech.com,12.954595,77.71789,Marathahalli,09:00,18:00,male,Analytics,0,0,10
+EMP0492,Ganesh Reddy,919026213491,ganesh.reddy492@amrtech.com,13.055162,77.626817,Hennur,09:00,18:00,male,Finance,0,0,10
+EMP0493,Suresh Tiwari,919816224192,suresh.tiwari493@amrtech.com,12.959448,77.621768,Indiranagar,19:00,04:00,male,HR,0,0,10
+EMP0494,Anand Murthy,917334522402,anand.murthy494@amrtech.com,12.935851,77.617254,Koramangala,00:00,09:00,male,Design,0,0,10
+EMP0495,Ajay Gupta,919215233002,ajay.gupta495@amrtech.com,12.932668,77.637918,Koramangala,20:00,05:00,male,Engineering,0,0,10
+EMP0496,Mahesh Mukherjee,918334436786,mahesh.mukherjee496@amrtech.com,12.923706,77.637227,HSR Layout,10:00,19:00,male,Finance,0,0,10
+EMP0497,Archana Dubey,918305280521,archana.dubey497@amrtech.com,12.93813,77.712297,Marathahalli,10:30,19:30,female,Analytics,0,0,10
+EMP0498,Siddharth Mukherjee,917839332926,siddharth.mukherjee498@amrtech.com,12.851885,77.667965,Electronic City,08:00,17:00,male,Analytics,0,0,10
+EMP0499,Priya Patil,917102693781,priya.patil499@amrtech.com,12.986768,77.707569,KR Puram,14:00,23:00,female,DevOps,0,0,10
+EMP0500,Rahul Kamath,917006279398,rahul.kamath500@amrtech.com,12.994482,77.641054,Banaswadi,08:30,17:30,male,Infrastructure,0,0,10
+EMP0501,Arun Verma,919275535874,arun.verma501@amrtech.com,12.926091,77.639125,Koramangala,08:30,17:30,male,DevOps,0,0,10
+EMP0502,Naveen Ghosh,918201840395,naveen.ghosh502@amrtech.com,12.944538,77.622691,Koramangala,18:00,03:00,male,QA,0,0,10
+EMP0503,Girish Bose,918599840853,girish.bose503@amrtech.com,12.969054,77.722017,Whitefield,07:00,16:00,male,Sales,0,0,10
+EMP0504,Anitha Srivastava,918693725910,anitha.srivastava504@amrtech.com,12.967013,77.721167,Doddanekundi,09:30,18:30,female,QA,0,0,10
+EMP0505,Deepak Das,918252738994,deepak.das505@amrtech.com,12.942593,77.57276,Jayanagar,14:00,23:00,male,Data,0,0,10
+EMP0506,Karthik Shetty,918366047498,karthik.shetty506@amrtech.com,13.012166,77.672726,Banaswadi,07:00,16:00,male,Sales,0,0,10
+EMP0507,Padma Mukherjee,919511301900,padma.mukherjee507@amrtech.com,12.837805,77.666925,Electronic City,01:00,10:00,female,QA,0,0,10
+EMP0508,Girish Pillai,919301778419,girish.pillai508@amrtech.com,12.94075,77.613632,Koramangala,11:00,20:00,male,Finance,0,0,10
+EMP0509,Vidya Pillai,917388354759,vidya.pillai509@amrtech.com,12.9128,77.602726,Bannerghatta Road,09:00,18:00,female,Product,0,0,10
+EMP0510,Nagesh Reddy,917923507241,nagesh.reddy510@amrtech.com,12.941662,77.687166,Marathahalli,08:30,17:30,male,Security,0,0,10
+EMP0511,Pradeep Kulkarni,919205292512,pradeep.kulkarni511@amrtech.com,12.900204,77.670842,Harlur,07:30,16:30,male,Engineering,0,0,10
+EMP0512,Amit Kulkarni,918942189222,amit.kulkarni512@amrtech.com,12.911141,77.658383,Sarjapura Road,15:00,00:00,male,Support,0,0,10
+EMP0513,Deepak Pillai,917051354601,deepak.pillai513@amrtech.com,13.018942,77.622099,Nagavara,10:00,19:00,male,Engineering,0,0,10
+EMP0514,Sneha Pai,919947572742,sneha.pai514@amrtech.com,12.929428,77.652899,HSR Layout,14:00,23:00,female,Marketing,0,0,10
+EMP0515,Ravi Sharma,917276905285,ravi.sharma515@amrtech.com,12.884788,77.604849,Bannerghatta Road,11:00,20:00,male,DevOps,0,0,10
+EMP0516,Shruthi Pillai,917183379287,shruthi.pillai516@amrtech.com,12.97055,77.768384,Whitefield,10:00,19:00,female,Sales,0,0,10
+EMP0517,Vignesh Kulkarni,919130846652,vignesh.kulkarni517@amrtech.com,12.986977,77.732082,Whitefield,08:30,17:30,male,Engineering,0,0,10
+EMP0518,Sunita Murthy,918201966146,sunita.murthy518@amrtech.com,12.904809,77.64917,HSR Layout,10:30,19:30,female,Sales,0,0,10
+EMP0519,Ganesh Kapoor,918267467039,ganesh.kapoor519@amrtech.com,12.930202,77.623765,BTM Layout,20:00,05:00,male,Sales,0,0,10
+EMP0520,Sindhu Deshpande,917589424206,sindhu.deshpande520@amrtech.com,12.914845,77.62756,BTM Layout,17:00,02:00,female,HR,0,0,10
+EMP0521,Shankar Pandey,917083880626,shankar.pandey521@amrtech.com,12.943712,77.747836,Whitefield,21:00,06:00,male,HR,0,0,10
+EMP0522,Siddharth Bhat,919429453032,siddharth.bhat522@amrtech.com,13.033921,77.609397,Nagavara,14:00,23:00,male,Support,0,0,10
+EMP0523,Shilpa Gupta,917125857393,shilpa.gupta523@amrtech.com,12.896413,77.653268,HSR Sec 5,00:00,09:00,female,Legal,0,0,10
+EMP0524,Rohit Mishra,918535162577,rohit.mishra524@amrtech.com,12.91744,77.602437,BTM Layout,18:00,03:00,male,Infrastructure,0,0,10
+EMP0525,Saritha Malhotra,918035743379,saritha.malhotra525@amrtech.com,13.057222,77.653808,Hennur,09:30,18:30,female,Data,0,0,10
+EMP0526,Shreyas Gupta,919472578783,shreyas.gupta526@amrtech.com,12.999189,77.687686,Hoodi,15:00,00:00,male,Security,0,0,10
+EMP0527,Ajay Joshi,918015979384,ajay.joshi527@amrtech.com,12.858403,77.632858,Begur,21:00,06:00,male,Design,0,0,10
+EMP0528,Parvathi Sharma,918510463320,parvathi.sharma528@amrtech.com,12.952607,77.611566,Koramangala,08:00,17:00,female,Design,0,0,10
+EMP0529,Chandana Pandey,918327372855,chandana.pandey529@amrtech.com,12.92736,77.645072,HSR Layout,07:30,16:30,female,Product,0,0,10
+EMP0530,Radha Sharma,919261079164,radha.sharma530@amrtech.com,12.848459,77.647504,Electronic City,21:00,06:00,female,Sales,1,0,10
+EMP0531,Anitha Kamath,917762184337,anitha.kamath531@amrtech.com,12.917756,77.637014,Silk Board,09:30,18:30,female,Legal,0,0,10
+EMP0532,Meera Yadav,917608393560,meera.yadav532@amrtech.com,13.086717,77.605387,Jakkur,08:00,17:00,female,Infrastructure,0,0,10
+EMP0533,Suma Pai,919843867732,suma.pai533@amrtech.com,12.9907,77.696489,Mahadevapura,06:30,15:30,female,HR,0,0,10
+EMP0534,Deepa Roy,918876335418,deepa.roy534@amrtech.com,13.034986,77.631497,Nagavara,21:00,06:00,female,Infrastructure,0,0,10
+EMP0535,Vani Tiwari,919978819212,vani.tiwari535@amrtech.com,12.98369,77.731245,Whitefield,20:00,05:00,female,Legal,0,0,10
+EMP0536,Parvathi Joshi,918625147377,parvathi.joshi536@amrtech.com,12.901224,77.651307,HSR Sec 5,09:00,18:00,female,Data,0,0,10
+EMP0537,Priya Bose,919460306692,priya.bose537@amrtech.com,12.905282,77.595263,Bannerghatta Road,09:00,18:00,female,HR,0,0,10
+EMP0538,Ajay Chauhan,918366731217,ajay.chauhan538@amrtech.com,13.049443,77.589749,Hebbal,08:00,17:00,male,Legal,0,0,10
+EMP0539,Arun Mathur,917604058666,arun.mathur539@amrtech.com,12.953935,77.559723,Basavanagudi,08:30,17:30,male,Finance,0,0,10
+EMP0540,Kiran Srivastava,917381075297,kiran.srivastava540@amrtech.com,12.951497,77.698418,Marathahalli,17:00,02:00,male,Security,0,0,10
+EMP0541,Arjun Kumar,918139078760,arjun.kumar541@amrtech.com,12.994837,77.549095,Rajajinagar,19:00,04:00,male,DevOps,0,0,10
+EMP0542,Pooja Roy,917005502537,pooja.roy542@amrtech.com,12.913155,77.604007,Bannerghatta Road,07:30,16:30,female,Engineering,0,0,10
+EMP0543,Girish Mathur,918626558140,girish.mathur543@amrtech.com,12.997204,77.577708,Malleshwaram,07:00,16:00,male,Finance,0,0,10
+EMP0544,Shiva Kapoor,919951331472,shiva.kapoor544@amrtech.com,12.925829,77.627987,HSR Layout,19:00,04:00,male,DevOps,0,0,10
+EMP0545,Mahesh Sharma,918368878709,mahesh.sharma545@amrtech.com,12.940344,77.631489,Koramangala,10:30,19:30,male,Data,0,0,10
+EMP0546,Swathi Patel,917322132937,swathi.patel546@amrtech.com,12.966906,77.622128,Indiranagar,09:00,18:00,female,Support,0,0,10
+EMP0547,Tejaswini Agarwal,917133114792,tejaswini.agarwal547@amrtech.com,13.007532,77.569848,Rajajinagar,17:00,02:00,female,HR,0,0,10
+EMP0548,Kiran Nair,917434898985,kiran.nair548@amrtech.com,12.870939,77.61137,Begur,21:00,06:00,male,Finance,0,0,10
+EMP0549,Vignesh Roy,919319821061,vignesh.roy549@amrtech.com,12.992418,77.53944,Rajajinagar,10:00,19:00,male,Data,0,0,10
+EMP0550,Sneha Dubey,919360783034,sneha.dubey550@amrtech.com,12.907428,77.599632,Bannerghatta Road,09:00,18:00,female,Security,0,0,10
+EMP0551,Nisha Swamy,919843355206,nisha.swamy551@amrtech.com,13.042872,77.616592,Thanisandra,06:30,15:30,female,Marketing,0,0,10
+EMP0552,Deepa Srivastava,918253320675,deepa.srivastava552@amrtech.com,12.988223,77.526201,Vijayanagar,20:00,05:00,female,QA,0,0,10
+EMP0553,Rohit Mathur,919839145425,rohit.mathur553@amrtech.com,12.994831,77.650958,Indiranagar,18:00,03:00,male,Data,0,0,10
+EMP0554,Swathi Pai,917801367625,swathi.pai554@amrtech.com,12.997569,77.7636,Whitefield,09:00,18:00,female,Sales,0,0,10
+EMP0555,Sindhu Dubey,917264739091,sindhu.dubey555@amrtech.com,12.891446,77.649183,Bommanahalli,07:30,16:30,female,Product,0,0,10
+EMP0556,Pavithra Pandey,918778059107,pavithra.pandey556@amrtech.com,13.007221,77.567896,Sadashivanagar,08:30,17:30,female,Infrastructure,0,0,10
+EMP0557,Vikram Patil,919300016872,vikram.patil557@amrtech.com,12.967926,77.738076,Whitefield,12:00,21:00,male,Marketing,0,0,10
+EMP0558,Rohit Hegde,917339109365,rohit.hegde558@amrtech.com,12.970397,77.650528,Indiranagar,06:30,15:30,male,HR,0,0,10
+EMP0559,Vikram Dubey,919909990149,vikram.dubey559@amrtech.com,12.992681,77.726041,Doddanekundi,12:00,21:00,male,Design,0,0,10
+EMP0560,Kiran Verma,917827752234,kiran.verma560@amrtech.com,12.981013,77.693159,Mahadevapura,08:30,17:30,male,Product,0,0,10
+EMP0561,Santosh Srivastava,917635132230,santosh.srivastava561@amrtech.com,12.848248,77.622981,Begur,02:00,11:00,male,Security,0,0,10
+EMP0562,Ravi Gowda,918666873181,ravi.gowda562@amrtech.com,12.901072,77.658182,Sarjapura Road,19:00,04:00,male,Support,0,0,10
+EMP0563,Vinitha Kumar,919676013419,vinitha.kumar563@amrtech.com,12.985747,77.674693,KR Puram,21:00,06:00,female,Design,0,0,10
+EMP0564,Naveen Dubey,919525157887,naveen.dubey564@amrtech.com,13.003171,77.570159,Rajajinagar,11:00,20:00,male,Design,0,0,10
+EMP0565,Shiva Mukherjee,917433750626,shiva.mukherjee565@amrtech.com,13.097021,77.587147,Yelahanka,09:30,18:30,male,Infrastructure,0,0,10
+EMP0566,Anusha Prasad,918645159179,anusha.prasad566@amrtech.com,12.888669,77.624131,Hulimavu,09:30,18:30,female,Marketing,0,0,10
+EMP0567,Sindhu Kulkarni,917617842513,sindhu.kulkarni567@amrtech.com,13.011565,77.699585,KR Puram,15:00,00:00,female,Design,0,0,10
+EMP0568,Shruthi Bose,918020395327,shruthi.bose568@amrtech.com,12.917045,77.595852,BTM Layout,09:00,18:00,female,Engineering,0,0,10
+EMP0569,Amit Kamath,918301611123,amit.kamath569@amrtech.com,13.041698,77.616823,Hebbal,12:00,21:00,male,Data,0,0,10
+EMP0570,Arun Gupta,917577181411,arun.gupta570@amrtech.com,12.971751,77.540364,Vijayanagar,07:00,16:00,male,Data,0,0,10
+EMP0571,Dinesh Roy,918790025237,dinesh.roy571@amrtech.com,12.930227,77.62351,Koramangala,06:30,15:30,male,Design,0,0,10
+EMP0572,Anusha Chatterjee,919080741273,anusha.chatterjee572@amrtech.com,12.947941,77.724477,Marathahalli,09:00,18:00,female,Infrastructure,0,0,10
+EMP0573,Deepa Rao,918336263518,deepa.rao573@amrtech.com,13.021628,77.601874,Hebbal,08:30,17:30,female,Analytics,0,0,10
+EMP0574,Shiva Sharma,917746196273,shiva.sharma574@amrtech.com,12.917197,77.592298,BTM Layout,06:30,15:30,male,DevOps,0,0,10
+EMP0575,Kavitha Jain,917217150457,kavitha.jain575@amrtech.com,12.899922,77.595989,BTM Layout,09:00,18:00,female,Legal,0,0,10
+EMP0576,Vinitha Tyagi,918704854104,vinitha.tyagi576@amrtech.com,12.919761,77.62338,Silk Board,08:30,17:30,female,Marketing,0,0,10
+EMP0577,Chandana Chauhan,918915999663,chandana.chauhan577@amrtech.com,13.016293,77.581135,RT Nagar,13:00,22:00,female,Product,0,0,10
+EMP0578,Pradeep Patel,918110935906,pradeep.patel578@amrtech.com,12.951361,77.701271,Marathahalli,20:00,05:00,male,Analytics,0,0,10
+EMP0579,Asha Patel,919457829635,asha.patel579@amrtech.com,13.043899,77.618684,Hebbal,07:30,16:30,female,Infrastructure,0,0,10
+EMP0580,Manjunath Verma,918155705163,manjunath.verma580@amrtech.com,12.931405,77.621686,Koramangala,09:30,18:30,male,Marketing,0,0,10
+EMP0581,Tarun Chopra,917038216544,tarun.chopra581@amrtech.com,12.987705,77.723885,Doddanekundi,09:00,18:00,male,Sales,0,0,10
+EMP0582,Rahul Gupta,918084008690,rahul.gupta582@amrtech.com,12.913652,77.654636,HSR Sec 5,06:30,15:30,male,Design,0,0,10
+EMP0583,Suresh Murthy,918820236332,suresh.murthy583@amrtech.com,12.968941,77.654374,CV Raman Nagar,07:00,16:00,male,Legal,0,0,10
+EMP0584,Vinitha Hegde,919908535332,vinitha.hegde584@amrtech.com,13.014329,77.675724,KR Puram,09:00,18:00,female,Support,0,0,10
+EMP0585,Namitha Malhotra,918607304606,namitha.malhotra585@amrtech.com,12.882653,77.578351,Bannerghatta Road,09:30,18:30,female,Support,0,0,10
+EMP0586,Pooja Agarwal,917274178050,pooja.agarwal586@amrtech.com,12.90844,77.529907,Banashankari,09:00,18:00,female,Finance,0,0,10
+EMP0587,Ramesh Kapoor,919798027184,ramesh.kapoor587@amrtech.com,13.033069,77.654432,Kalyan Nagar,09:00,18:00,male,Data,0,0,10
+EMP0588,Asha Chauhan,918735589535,asha.chauhan588@amrtech.com,12.980507,77.701805,KR Puram,22:00,07:00,female,Marketing,0,0,10
+EMP0589,Chandana Swamy,918114227340,chandana.swamy589@amrtech.com,13.023685,77.706199,KR Puram,07:30,16:30,female,Legal,0,0,10
+EMP0590,Vani Dubey,917815679418,vani.dubey590@amrtech.com,12.964392,77.721223,Doddanekundi,07:30,16:30,female,Finance,0,0,10
+EMP0591,Rohit Malhotra,918539733450,rohit.malhotra591@amrtech.com,12.965122,77.737702,Whitefield,10:00,19:00,male,Support,0,0,10
+EMP0592,Mohan Joshi,918261792922,mohan.joshi592@amrtech.com,13.031225,77.624112,Hennur,11:00,20:00,male,QA,0,0,10
+EMP0593,Mohan Banerjee,917786272577,mohan.banerjee593@amrtech.com,12.935084,77.600501,Jayanagar,20:00,05:00,male,Marketing,0,0,10
+EMP0594,Radha Chatterjee,918318921193,radha.chatterjee594@amrtech.com,13.003898,77.585189,Sadashivanagar,08:30,17:30,female,HR,0,0,10
+EMP0595,Archana Jain,917505867569,archana.jain595@amrtech.com,12.989959,77.638657,Indiranagar,18:00,03:00,female,Sales,0,0,10
+EMP0596,Prasad Rao,919028168087,prasad.rao596@amrtech.com,12.910727,77.657499,HSR Sec 5,09:30,18:30,male,Legal,0,0,10
+EMP0597,Vikram Hegde,918774282158,vikram.hegde597@amrtech.com,12.981688,77.635647,Indiranagar,12:00,21:00,male,Engineering,0,0,10
+EMP0598,Rakesh Patil,919445569788,rakesh.patil598@amrtech.com,13.011652,77.576237,Sadashivanagar,08:00,17:00,male,Legal,0,0,10
+EMP0599,Vani Joshi,917347082594,vani.joshi599@amrtech.com,12.834278,77.671703,Electronic City,09:00,18:00,female,Sales,0,0,10
+EMP0600,Asha Kumar,918941553836,asha.kumar600@amrtech.com,12.892618,77.644733,HSR Layout,13:00,22:00,female,Data,0,0,10
+EMP0601,Kiran Mathur,917378134712,kiran.mathur601@amrtech.com,12.906155,77.589824,Jayanagar,09:00,18:00,male,Product,0,0,10
+EMP0602,Rohit Deshpande,917020053819,rohit.deshpande602@amrtech.com,13.007308,77.566125,Malleshwaram,08:00,17:00,male,Engineering,0,0,10
+EMP0603,Anand Banerjee,919280772748,anand.banerjee603@amrtech.com,13.07816,77.607531,Jakkur,07:30,16:30,male,DevOps,1,1,10
+EMP0604,Praveen Bose,918478971008,praveen.bose604@amrtech.com,13.014212,77.59724,Hebbal,00:00,09:00,male,Data,0,0,10
+EMP0605,Kiran Rao,917196358835,kiran.rao605@amrtech.com,12.88786,77.566238,JP Nagar,09:30,18:30,male,Data,0,0,10
+EMP0606,Vikram Kamath,918862577974,vikram.kamath606@amrtech.com,12.892534,77.649149,HSR Layout,10:00,19:00,male,Legal,0,0,10
+EMP0607,Siddharth Bhat,917809283659,siddharth.bhat607@amrtech.com,12.949603,77.610681,Koramangala,00:00,09:00,male,Product,0,0,10
+EMP0608,Praveen Gupta,917563524533,praveen.gupta608@amrtech.com,12.993936,77.644918,Indiranagar,19:00,04:00,male,DevOps,0,0,10
+EMP0609,Keerthi Ghosh,919794049663,keerthi.ghosh609@amrtech.com,13.071536,77.618445,Jakkur,09:30,18:30,female,Infrastructure,0,0,10
+EMP0610,Savitha Thakur,917208679403,savitha.thakur610@amrtech.com,12.899915,77.586656,JP Nagar,07:30,16:30,female,Design,0,0,10
+EMP0611,Amit Nair,919962452613,amit.nair611@amrtech.com,13.035501,77.633028,Nagavara,19:00,04:00,male,QA,0,0,10
+EMP0612,Rohit Bose,917657675888,rohit.bose612@amrtech.com,12.83907,77.65278,Electronic City,08:00,17:00,male,DevOps,0,0,10
+EMP0613,Varsha Naidu,919845342687,varsha.naidu613@amrtech.com,12.960347,77.736215,Whitefield,00:00,09:00,female,Support,0,0,10
+EMP0614,Pooja Tyagi,919652992543,pooja.tyagi614@amrtech.com,13.028502,77.626497,Nagavara,07:30,16:30,female,QA,0,0,10
+EMP0615,Nagesh Singh,918129550258,nagesh.singh615@amrtech.com,12.848787,77.659667,Electronic City,09:30,18:30,male,Security,0,0,10
+EMP0616,Mahesh Patel,917169246232,mahesh.patel616@amrtech.com,12.927016,77.48817,Kengeri,11:00,20:00,male,Support,0,0,10
+EMP0617,Rakesh Das,917011759631,rakesh.das617@amrtech.com,12.974347,77.659325,CV Raman Nagar,06:30,15:30,male,Engineering,0,0,10
+EMP0618,Bhaskar Mathur,917640570713,bhaskar.mathur618@amrtech.com,12.891351,77.583687,Bannerghatta Road,00:00,09:00,male,QA,0,0,10
+EMP0619,Ramesh Kapoor,917992825867,ramesh.kapoor619@amrtech.com,13.005997,77.701202,Hoodi,20:00,05:00,male,Sales,0,0,10
+EMP0620,Arun Joshi,917169412921,arun.joshi620@amrtech.com,12.973625,77.682141,Marathahalli,18:00,03:00,male,Security,0,0,10
+EMP0621,Lavanya Pillai,917408015311,lavanya.pillai621@amrtech.com,12.948775,77.640486,Koramangala,07:30,16:30,female,Security,0,0,10
+EMP0622,Bhaskar Kapoor,917732344664,bhaskar.kapoor622@amrtech.com,12.913249,77.59647,Bannerghatta Road,20:00,05:00,male,Finance,0,0,10
+EMP0623,Vignesh Gowda,918600399955,vignesh.gowda623@amrtech.com,13.045815,77.631274,Hennur,08:00,17:00,male,Security,0,0,10
+EMP0624,Nikhil Murthy,918656635401,nikhil.murthy624@amrtech.com,12.921062,77.547151,Banashankari,10:00,19:00,male,Analytics,0,0,10
+EMP0625,Kiran Pillai,917569132884,kiran.pillai625@amrtech.com,13.067385,77.661853,Hennur,09:30,18:30,male,Analytics,0,0,10
+EMP0626,Arun Patil,919537253239,arun.patil626@amrtech.com,12.905936,77.640206,Bommanahalli,00:00,09:00,male,Sales,0,0,10
+EMP0627,Swathi Mukherjee,918540170604,swathi.mukherjee627@amrtech.com,12.902534,77.622843,BTM Layout,09:30,18:30,female,Design,1,0,10
+EMP0628,Deepak Agarwal,919096471391,deepak.agarwal628@amrtech.com,12.912151,77.654248,Harlur,21:00,06:00,male,QA,0,0,10
+EMP0629,Harshitha Shetty,917053086688,harshitha.shetty629@amrtech.com,12.889722,77.60363,Bannerghatta Road,22:00,07:00,female,Analytics,0,0,10
+EMP0630,Vignesh Dubey,917962007876,vignesh.dubey630@amrtech.com,12.968411,77.761263,Whitefield,16:00,01:00,male,Marketing,0,0,10
+EMP0631,Prasad Naidu,918859067602,prasad.naidu631@amrtech.com,12.995033,77.573982,Sadashivanagar,09:00,18:00,male,Marketing,0,0,10
+EMP0632,Suresh Deshpande,917638465996,suresh.deshpande632@amrtech.com,12.910963,77.614321,Silk Board,00:00,09:00,male,Security,0,0,10
+EMP0633,Rahul Kapoor,917673997936,rahul.kapoor633@amrtech.com,12.999669,77.760609,Whitefield,19:00,04:00,male,Support,0,0,10
+EMP0634,Ravi Banerjee,919111611923,ravi.banerjee634@amrtech.com,12.958973,77.650315,Indiranagar,19:00,04:00,male,Finance,0,0,10
+EMP0635,Radha Tiwari,919763026830,radha.tiwari635@amrtech.com,12.957214,77.545137,Vijayanagar,17:00,02:00,female,HR,0,0,10
+EMP0636,Shiva More,917378042415,shiva.more636@amrtech.com,13.000645,77.568837,Rajajinagar,12:00,21:00,male,Security,0,0,10
+EMP0637,Karthik Kapoor,917076317824,karthik.kapoor637@amrtech.com,12.958481,77.679782,Marathahalli,09:30,18:30,male,QA,0,0,10
+EMP0638,Manoj Chauhan,919658868885,manoj.chauhan638@amrtech.com,12.88894,77.578953,JP Nagar,07:30,16:30,male,Marketing,0,0,10
+EMP0639,Varsha Jain,918463957634,varsha.jain639@amrtech.com,12.931031,77.610169,Silk Board,00:00,09:00,female,Finance,0,0,10
+EMP0640,Rakesh Tiwari,919661840210,rakesh.tiwari640@amrtech.com,13.090478,77.575143,Yelahanka,10:30,19:30,male,Design,0,0,10
+EMP0641,Sanjay Naidu,919829998009,sanjay.naidu641@amrtech.com,12.872455,77.603808,Begur,07:00,16:00,male,DevOps,1,0,10
+EMP0642,Mahesh Tiwari,919241908873,mahesh.tiwari642@amrtech.com,12.898112,77.574295,JP Nagar,08:30,17:30,male,Finance,0,0,10
+EMP0643,Anitha Ghosh,918757546829,anitha.ghosh643@amrtech.com,12.930477,77.620153,Silk Board,21:00,06:00,female,QA,0,0,10
+EMP0644,Sneha Verma,918962997637,sneha.verma644@amrtech.com,12.977457,77.629841,Indiranagar,13:00,22:00,female,Security,0,0,10
+EMP0645,Anusha Reddy,919719747078,anusha.reddy645@amrtech.com,13.064554,77.613744,Thanisandra,13:00,22:00,female,Security,0,0,10
+EMP0646,Nikhil Malhotra,919531093634,nikhil.malhotra646@amrtech.com,12.978533,77.701054,Marathahalli,10:00,19:00,male,Support,0,0,10
+EMP0647,Vijay Tiwari,918858906417,vijay.tiwari647@amrtech.com,13.05679,77.621858,Hennur,14:00,23:00,male,Security,0,0,10
+EMP0648,Ajay Bose,919484872186,ajay.bose648@amrtech.com,12.924302,77.621711,BTM Layout,18:00,03:00,male,Product,0,0,10
+EMP0649,Nagesh Chauhan,918382308441,nagesh.chauhan649@amrtech.com,13.034726,77.610744,Nagavara,18:00,03:00,male,Support,0,0,10
+EMP0650,Prakash Banerjee,918066177492,prakash.banerjee650@amrtech.com,12.935081,77.616734,Koramangala,07:30,16:30,male,Data,0,0,10
+EMP0651,Anitha Iyer,918772728313,anitha.iyer651@amrtech.com,12.969056,77.672051,CV Raman Nagar,09:00,18:00,female,Design,0,0,10
+EMP0652,Smitha Tiwari,918348236583,smitha.tiwari652@amrtech.com,12.970468,77.722811,Whitefield,08:30,17:30,female,Analytics,0,0,10
+EMP0653,Usha Thakur,918248029429,usha.thakur653@amrtech.com,12.992881,77.59018,Sadashivanagar,06:30,15:30,female,Marketing,0,0,10
+EMP0654,Suresh Joshi,919164205833,suresh.joshi654@amrtech.com,12.943873,77.617886,Koramangala,07:00,16:00,male,Support,0,0,10
+EMP0655,Pavithra Tiwari,919063173119,pavithra.tiwari655@amrtech.com,12.914897,77.608879,Jayanagar,09:00,18:00,female,Design,0,0,10
+EMP0656,Karthik Pandey,918228051310,karthik.pandey656@amrtech.com,12.879107,77.617617,Begur,21:00,06:00,male,Legal,0,0,10
+EMP0657,Amit Deshpande,917624173500,amit.deshpande657@amrtech.com,12.924863,77.568572,JP Nagar,15:00,00:00,male,Engineering,0,0,10
+EMP0658,Kiran Swamy,919935139119,kiran.swamy658@amrtech.com,13.030057,77.602839,Hebbal,15:00,00:00,male,Data,0,0,10
+EMP0659,Venkat Banerjee,919324316421,venkat.banerjee659@amrtech.com,12.949817,77.762783,Whitefield,14:00,23:00,male,Engineering,0,0,10
+EMP0660,Manjunath Chatterjee,919413277601,manjunath.chatterjee660@amrtech.com,13.019397,77.673228,Banaswadi,15:00,00:00,male,Security,0,0,10
+EMP0661,Akash Bose,918235398622,akash.bose661@amrtech.com,12.962615,77.652073,Indiranagar,13:00,22:00,male,Analytics,0,0,10
+EMP0662,Manjunath Shetty,919371357111,manjunath.shetty662@amrtech.com,12.961403,77.777408,Whitefield,10:30,19:30,male,Engineering,1,0,10
+EMP0663,Tarun More,917968723414,tarun.more663@amrtech.com,12.843731,77.651266,Electronic City,09:00,18:00,male,Legal,0,0,10
+EMP0664,Parvathi Pandey,919591527330,parvathi.pandey664@amrtech.com,12.905304,77.605573,Jayanagar,09:30,18:30,female,DevOps,0,0,10
+EMP0665,Sunita Chopra,917319841893,sunita.chopra665@amrtech.com,12.91051,77.63636,HSR Sec 5,14:00,23:00,female,Product,0,0,10
+EMP0666,Kavitha Shinde,918198777962,kavitha.shinde666@amrtech.com,12.908208,77.583087,Bannerghatta Road,14:00,23:00,female,Support,0,0,10
+EMP0667,Rahul Kamath,919002877824,rahul.kamath667@amrtech.com,12.994765,77.67683,KR Puram,13:00,22:00,male,Analytics,0,0,10
+EMP0668,Nagesh Nair,919685929361,nagesh.nair668@amrtech.com,12.964125,77.540793,Vijayanagar,09:30,18:30,male,Design,0,0,10
+EMP0669,Mohan Bhat,917313020613,mohan.bhat669@amrtech.com,12.931372,77.588148,Basavanagudi,08:30,17:30,male,Infrastructure,0,0,10
+EMP0670,Vikram Rao,919169561289,vikram.rao670@amrtech.com,12.905556,77.576707,Jayanagar,10:30,19:30,male,Product,0,0,10
+EMP0671,Radha Verma,919848999900,radha.verma671@amrtech.com,12.947277,77.607029,Koramangala,09:00,18:00,female,Finance,0,0,10
+EMP0672,Prasad Mishra,919039496086,prasad.mishra672@amrtech.com,12.90385,77.577272,Jayanagar,09:30,18:30,male,Support,0,0,10
+EMP0673,Varsha Bhat,918914126243,varsha.bhat673@amrtech.com,13.030789,77.598361,Hebbal,12:00,21:00,female,DevOps,0,0,10
+EMP0674,Suresh Chopra,918378413965,suresh.chopra674@amrtech.com,12.967646,77.77781,Whitefield,10:30,19:30,male,HR,0,0,10
+EMP0675,Rajesh Roy,918214741296,rajesh.roy675@amrtech.com,12.996727,77.580864,Malleshwaram,18:00,03:00,male,Engineering,0,0,10
+EMP0676,Namitha More,919090810307,namitha.more676@amrtech.com,13.124301,77.577578,Yelahanka,06:30,15:30,female,Engineering,0,0,10
+EMP0677,Nisha Naidu,917718955214,nisha.naidu677@amrtech.com,12.896058,77.596327,Hulimavu,08:30,17:30,female,Infrastructure,0,1,10
+EMP0678,Varsha Srivastava,917915580209,varsha.srivastava678@amrtech.com,12.957399,77.766389,Whitefield,10:30,19:30,female,Security,0,0,10
+EMP0679,Smitha Chatterjee,918869331955,smitha.chatterjee679@amrtech.com,12.919357,77.57186,Jayanagar,09:00,18:00,female,Marketing,0,0,10
+EMP0680,Amit Jain,918424706705,amit.jain680@amrtech.com,13.008968,77.568882,Rajajinagar,06:30,15:30,male,Engineering,0,0,10
+EMP0681,Mohan Rao,919469444227,mohan.rao681@amrtech.com,13.004928,77.721215,Mahadevapura,10:00,19:00,male,Security,0,0,10
+EMP0682,Shankar Kulkarni,918859828364,shankar.kulkarni682@amrtech.com,12.898417,77.567628,JP Nagar,08:30,17:30,male,Finance,1,0,10
+EMP0683,Suresh Roy,919655790301,suresh.roy683@amrtech.com,12.934627,77.633408,Koramangala,10:00,19:00,male,QA,0,0,10
+EMP0684,Ravi Bhat,919159668272,ravi.bhat684@amrtech.com,12.997267,77.776563,Whitefield,18:00,03:00,male,QA,0,0,10
+EMP0685,Mahesh Banerjee,918879804739,mahesh.banerjee685@amrtech.com,12.910224,77.505138,Kengeri,07:00,16:00,male,HR,0,0,10
+EMP0686,Rajesh Gupta,917585753895,rajesh.gupta686@amrtech.com,12.912917,77.580417,Jayanagar,07:30,16:30,male,Analytics,0,0,10
+EMP0687,Shankar Menon,918280142912,shankar.menon687@amrtech.com,12.995228,77.665919,CV Raman Nagar,07:30,16:30,male,Marketing,0,0,10
+EMP0688,Suresh Pai,917047889782,suresh.pai688@amrtech.com,12.921679,77.619645,Silk Board,14:00,23:00,male,Support,0,0,10
+EMP0689,Geeta Chauhan,918692568000,geeta.chauhan689@amrtech.com,12.929627,77.639529,Koramangala,08:30,17:30,female,Support,0,0,10
+EMP0690,Lavanya Roy,918476831585,lavanya.roy690@amrtech.com,12.908707,77.607686,Bannerghatta Road,07:00,16:00,female,DevOps,0,0,10
+EMP0691,Kiran Joshi,917948277118,kiran.joshi691@amrtech.com,12.891914,77.644137,HSR Layout,10:00,19:00,male,Design,0,0,10
+EMP0692,Geeta Nair,919357297588,geeta.nair692@amrtech.com,12.981997,77.702383,Marathahalli,08:30,17:30,female,Sales,0,0,10
+EMP0693,Ramesh Naidu,917847902091,ramesh.naidu693@amrtech.com,13.042903,77.578355,Hebbal,08:30,17:30,male,Analytics,0,0,10
+EMP0694,Varsha Kapoor,918007310926,varsha.kapoor694@amrtech.com,12.91639,77.624397,Silk Board,09:30,18:30,female,QA,0,0,10
+EMP0695,Chandana More,918410235649,chandana.more695@amrtech.com,12.949745,77.746732,Whitefield,08:00,17:00,female,Design,0,0,10
+EMP0696,Geeta Pai,918358640560,geeta.pai696@amrtech.com,12.990419,77.778872,Whitefield,18:00,03:00,female,HR,0,0,10
+EMP0697,Ashok Chatterjee,919752380581,ashok.chatterjee697@amrtech.com,12.888711,77.686583,Harlur,08:00,17:00,male,HR,0,0,10
+EMP0698,Rakesh Agarwal,918987918631,rakesh.agarwal698@amrtech.com,13.044813,77.655622,Kalyan Nagar,01:00,10:00,male,Sales,0,0,10
+EMP0699,Ajay Kapoor,919605446007,ajay.kapoor699@amrtech.com,13.04072,77.637928,Hennur,12:00,21:00,male,QA,0,0,10
+EMP0700,Savitha Singh,918130584220,savitha.singh700@amrtech.com,12.977141,77.778871,Whitefield,08:00,17:00,female,Analytics,0,0,10
+EMP0701,Divya Tyagi,919712815143,divya.tyagi701@amrtech.com,12.879684,77.635973,Begur,00:00,09:00,female,Engineering,0,0,10
+EMP0702,Venkat Reddy,919369078206,venkat.reddy702@amrtech.com,13.124365,77.609166,Yelahanka,08:00,17:00,male,Data,0,0,10
+EMP0703,Tarun Menon,918571179066,tarun.menon703@amrtech.com,12.900117,77.584667,Bannerghatta Road,13:00,22:00,male,HR,0,0,10
+EMP0704,Mahesh Iyer,918995876216,mahesh.iyer704@amrtech.com,12.976508,77.557603,Rajajinagar,17:00,02:00,male,Support,0,0,10
+EMP0705,Bhaskar Das,919637264426,bhaskar.das705@amrtech.com,13.013533,77.575398,Hebbal,09:00,18:00,male,Marketing,0,0,10
+EMP0706,Ajay Dubey,919430146316,ajay.dubey706@amrtech.com,13.010232,77.600837,RT Nagar,08:00,17:00,male,Marketing,0,0,10
+EMP0707,Pradeep Reddy,917939820934,pradeep.reddy707@amrtech.com,12.992322,77.649954,Indiranagar,07:00,16:00,male,Infrastructure,0,0,10
+EMP0708,Kavitha Malhotra,917888087890,kavitha.malhotra708@amrtech.com,12.830875,77.659427,Electronic City,14:00,23:00,female,Support,0,0,10
+EMP0709,Nikhil Reddy,917171389355,nikhil.reddy709@amrtech.com,12.948544,77.695792,Marathahalli,22:00,07:00,male,Marketing,0,0,10
+EMP0710,Dinesh Chatterjee,918130933907,dinesh.chatterjee710@amrtech.com,12.885246,77.49505,Kengeri,09:00,18:00,male,Design,0,0,10
+EMP0711,Murali Yadav,919806059083,murali.yadav711@amrtech.com,12.916471,77.601737,JP Nagar,00:00,09:00,male,Legal,0,0,10
+EMP0712,Radha Mishra,918743078982,radha.mishra712@amrtech.com,13.045013,77.653352,Hennur,08:30,17:30,female,Finance,0,0,10
+EMP0713,Nagesh Kumar,919155373421,nagesh.kumar713@amrtech.com,13.045077,77.647592,Hennur,08:30,17:30,male,Legal,0,0,10
+EMP0714,Harshitha Murthy,917908459040,harshitha.murthy714@amrtech.com,12.92833,77.622972,HSR Layout,10:30,19:30,female,Product,0,0,10
+EMP0715,Sanjay Malhotra,917989329953,sanjay.malhotra715@amrtech.com,12.900001,77.593397,BTM Layout,08:00,17:00,male,HR,0,0,10
+EMP0716,Rohit Agarwal,917904966590,rohit.agarwal716@amrtech.com,12.889124,77.702523,Sarjapura Road,12:00,21:00,male,Design,0,0,10
+EMP0717,Kavitha Iyer,919463105817,kavitha.iyer717@amrtech.com,12.847403,77.660501,Electronic City,17:00,02:00,female,Design,0,0,10
+EMP0718,Geeta Menon,917240140248,geeta.menon718@amrtech.com,12.92991,77.638687,Koramangala,00:00,09:00,female,Product,0,0,10
+EMP0719,Nagesh Dubey,919738568701,nagesh.dubey719@amrtech.com,12.990378,77.721215,Mahadevapura,10:00,19:00,male,Engineering,0,0,10
+EMP0720,Manoj Verma,918929313730,manoj.verma720@amrtech.com,13.022006,77.60101,Hebbal,08:00,17:00,male,Design,0,0,10
+EMP0721,Anusha Chauhan,917612943949,anusha.chauhan721@amrtech.com,12.992601,77.629083,Indiranagar,07:00,16:00,female,Infrastructure,0,0,10
+EMP0722,Akash Prasad,917720359227,akash.prasad722@amrtech.com,12.996247,77.750415,Whitefield,09:30,18:30,male,Analytics,0,0,10
+EMP0723,Ravi Gupta,918624405402,ravi.gupta723@amrtech.com,12.927675,77.617966,Silk Board,15:00,00:00,male,HR,0,1,10
+EMP0724,Akash Chopra,918803005854,akash.chopra724@amrtech.com,12.890567,77.597457,Hulimavu,20:00,05:00,male,Security,0,0,10
+EMP0725,Prasad Chauhan,917167660765,prasad.chauhan725@amrtech.com,13.026169,77.620908,Nagavara,06:30,15:30,male,Legal,0,0,10
+EMP0726,Aparna Malhotra,917559758111,aparna.malhotra726@amrtech.com,12.972377,77.675901,Marathahalli,09:30,18:30,female,Legal,0,0,10
+EMP0727,Tarun Chopra,919788429082,tarun.chopra727@amrtech.com,13.078232,77.619954,Yelahanka,08:00,17:00,male,HR,0,0,10
+EMP0728,Pratibha Shinde,917985635941,pratibha.shinde728@amrtech.com,12.970558,77.630017,Indiranagar,06:30,15:30,female,Infrastructure,0,0,10
+EMP0729,Lavanya Banerjee,919992336359,lavanya.banerjee729@amrtech.com,12.990174,77.523972,Vijayanagar,14:00,23:00,female,Design,0,0,10
+EMP0730,Praveen Gowda,918216621076,praveen.gowda730@amrtech.com,12.985437,77.531905,Vijayanagar,09:00,18:00,male,Design,0,0,10
+EMP0731,Vani Chatterjee,917030554742,vani.chatterjee731@amrtech.com,12.986905,77.653471,Indiranagar,08:00,17:00,female,Design,0,0,10
+EMP0732,Usha Bose,918356787523,usha.bose732@amrtech.com,12.942685,77.607295,Jayanagar,01:00,10:00,female,HR,0,0,10
+EMP0733,Ramesh Prasad,919302552969,ramesh.prasad733@amrtech.com,12.921328,77.550326,Banashankari,14:00,23:00,male,HR,0,0,10
+EMP0734,Harish Banerjee,917874857628,harish.banerjee734@amrtech.com,12.97247,77.762559,Whitefield,08:00,17:00,male,HR,0,0,10
+EMP0735,Hema Tiwari,919077734079,hema.tiwari735@amrtech.com,12.888016,77.62628,Hulimavu,06:30,15:30,female,Data,0,0,10
+EMP0736,Harish Chatterjee,917592999772,harish.chatterjee736@amrtech.com,12.938856,77.617176,Koramangala,16:00,01:00,male,Security,0,0,10
+EMP0737,Smitha Patel,917430693397,smitha.patel737@amrtech.com,12.909701,77.547254,Banashankari,10:30,19:30,female,DevOps,0,0,10
+EMP0738,Prasad Bose,919940181914,prasad.bose738@amrtech.com,12.944049,77.60821,Jayanagar,15:00,00:00,male,Analytics,0,0,10
+EMP0739,Manoj Menon,919025801466,manoj.menon739@amrtech.com,12.940822,77.589256,Basavanagudi,15:00,00:00,male,Legal,0,0,10
+EMP0740,Keerthi Gowda,919615759047,keerthi.gowda740@amrtech.com,12.985968,77.525963,Vijayanagar,18:00,03:00,female,Engineering,0,0,10
+EMP0741,Suresh Mishra,918230375990,suresh.mishra741@amrtech.com,12.905414,77.632324,HSR Layout,01:00,10:00,male,Analytics,0,0,10
+EMP0742,Ajay Srivastava,919123296018,ajay.srivastava742@amrtech.com,12.910058,77.691353,Sarjapura Road,11:00,20:00,male,Sales,1,0,10
+EMP0743,Vikram Swamy,917836429847,vikram.swamy743@amrtech.com,13.026865,77.643699,Kalyan Nagar,08:00,17:00,male,Engineering,0,0,10
+EMP0744,Prasad Patel,919894912687,prasad.patel744@amrtech.com,12.87344,77.615837,Begur,06:30,15:30,male,Engineering,0,0,10
+EMP0745,Manoj Murthy,918715554644,manoj.murthy745@amrtech.com,12.872343,77.654111,Kudlu Gate,00:00,09:00,male,Finance,0,0,10
+EMP0746,Priya Chatterjee,917294708501,priya.chatterjee746@amrtech.com,12.837049,77.666146,Electronic City,19:00,04:00,female,Legal,0,0,10
+EMP0747,Krishna Bhat,918492394136,krishna.bhat747@amrtech.com,13.050813,77.60746,Nagavara,10:30,19:30,male,Security,0,0,10
+EMP0748,Sneha Dubey,917019977835,sneha.dubey748@amrtech.com,12.955255,77.562553,Basavanagudi,18:00,03:00,female,Data,0,0,10
+EMP0749,Akash Swamy,918460142398,akash.swamy749@amrtech.com,13.030276,77.610342,Nagavara,20:00,05:00,male,QA,0,0,10
+EMP0750,Shiva Prasad,919981531341,shiva.prasad750@amrtech.com,12.903992,77.630502,HSR Layout,20:00,05:00,male,Sales,0,0,10
+EMP0751,Shreyas Kamath,918970738992,shreyas.kamath751@amrtech.com,13.001867,77.545019,Rajajinagar,13:00,22:00,male,Marketing,0,0,10
+EMP0752,Rekha Prasad,917290143353,rekha.prasad752@amrtech.com,13.065945,77.658568,Hennur,06:30,15:30,female,HR,0,0,10
+EMP0753,Praveen Shetty,918771356036,praveen.shetty753@amrtech.com,12.987366,77.572759,Malleshwaram,08:30,17:30,male,Finance,0,1,10
+EMP0754,Ganesh Swamy,917399472479,ganesh.swamy754@amrtech.com,12.972518,77.645652,Indiranagar,09:00,18:00,male,HR,0,0,10
+EMP0755,Sunita Agarwal,918348073339,sunita.agarwal755@amrtech.com,12.967681,77.517734,Vijayanagar,18:00,03:00,female,Finance,0,0,10
+EMP0756,Lavanya Chopra,917816763181,lavanya.chopra756@amrtech.com,12.93278,77.631176,Koramangala,09:00,18:00,female,Sales,0,0,10
+EMP0757,Vidya Verma,917984438848,vidya.verma757@amrtech.com,12.962235,77.776667,Whitefield,13:00,22:00,female,DevOps,0,0,10
+EMP0758,Padma Naidu,917514874186,padma.naidu758@amrtech.com,12.995291,77.54296,Rajajinagar,09:30,18:30,female,Legal,0,0,10
+EMP0759,Rahul Banerjee,919325612900,rahul.banerjee759@amrtech.com,12.909655,77.537814,Banashankari,08:30,17:30,male,Engineering,0,0,10
+EMP0760,Geeta Murthy,919107992942,geeta.murthy760@amrtech.com,12.859411,77.647025,Electronic City,10:30,19:30,female,Product,0,0,10
+EMP0761,Radha Banerjee,919476758136,radha.banerjee761@amrtech.com,12.930427,77.623432,HSR Layout,09:30,18:30,female,Product,0,0,10
+EMP0762,Rajesh Reddy,919158114593,rajesh.reddy762@amrtech.com,12.979682,77.531909,Vijayanagar,09:00,18:00,male,Finance,0,0,10
+EMP0763,Rekha Bose,919225674121,rekha.bose763@amrtech.com,12.896871,77.573213,JP Nagar,10:00,19:00,female,Sales,0,1,10
+EMP0764,Satish Yadav,917432708635,satish.yadav764@amrtech.com,12.927549,77.630143,Koramangala,00:00,09:00,male,Finance,0,0,10
+EMP0765,Vidya Das,918157099546,vidya.das765@amrtech.com,12.983849,77.673779,KR Puram,00:00,09:00,female,Sales,0,0,10
+EMP0766,Rashmi Verma,918799990470,rashmi.verma766@amrtech.com,12.962083,77.644762,Indiranagar,13:00,22:00,female,Analytics,0,0,10
+EMP0767,Arjun Joshi,919454186065,arjun.joshi767@amrtech.com,12.980696,77.535604,Rajajinagar,00:00,09:00,male,Product,0,0,10
+EMP0768,Vignesh Murthy,918012775490,vignesh.murthy768@amrtech.com,12.941537,77.631939,Koramangala,12:00,21:00,male,Support,0,0,10
+EMP0769,Lavanya Menon,919031463806,lavanya.menon769@amrtech.com,12.969244,77.644707,Indiranagar,20:00,05:00,female,Infrastructure,1,0,10
+EMP0770,Akshitha Mishra,919293437741,akshitha.mishra770@amrtech.com,13.012813,77.635574,Kalyan Nagar,00:00,09:00,female,Analytics,0,0,10
+EMP0771,Geeta Nair,918711123163,geeta.nair771@amrtech.com,12.98682,77.523105,Vijayanagar,12:00,21:00,female,QA,0,0,10
+EMP0772,Rohit Srivastava,917413613460,rohit.srivastava772@amrtech.com,13.011403,77.577245,Sadashivanagar,06:30,15:30,male,Sales,0,0,10
+EMP0773,Hema Prasad,918478071244,hema.prasad773@amrtech.com,13.040436,77.638511,Hennur,00:00,09:00,female,Engineering,0,0,10
+EMP0774,Nagesh Singh,919477568014,nagesh.singh774@amrtech.com,12.919892,77.572542,JP Nagar,14:00,23:00,male,Design,0,0,10
+EMP0775,Mahesh Bhat,918396252148,mahesh.bhat775@amrtech.com,13.042483,77.598366,Thanisandra,09:30,18:30,male,Marketing,0,0,10
+EMP0776,Manoj Deshpande,919635665829,manoj.deshpande776@amrtech.com,12.971519,77.721627,Marathahalli,09:30,18:30,male,Data,0,0,10
+EMP0777,Shankar Kamath,918811688007,shankar.kamath777@amrtech.com,12.932839,77.632544,Koramangala,06:30,15:30,male,Marketing,0,0,10
+EMP0778,Manoj Patel,918475860255,manoj.patel778@amrtech.com,13.056285,77.646758,Hennur,08:30,17:30,male,DevOps,0,0,10
+EMP0779,Nagesh Kapoor,918698467700,nagesh.kapoor779@amrtech.com,12.92749,77.563274,Basavanagudi,20:00,05:00,male,Data,0,0,10
+EMP0780,Karthik Yadav,919237401751,karthik.yadav780@amrtech.com,12.95205,77.524935,Vijayanagar,08:00,17:00,male,Sales,0,0,10
+EMP0781,Roopa Das,919843365198,roopa.das781@amrtech.com,12.926112,77.608751,Koramangala,10:00,19:00,female,Data,0,0,10
+EMP0782,Deepa Kulkarni,917442421654,deepa.kulkarni782@amrtech.com,12.975769,77.541915,Vijayanagar,07:00,16:00,female,QA,0,0,10
+EMP0783,Amit Mukherjee,918705155784,amit.mukherjee783@amrtech.com,13.039186,77.658983,Kalyan Nagar,19:00,04:00,male,Support,0,0,10
+EMP0784,Meera Gowda,919812484901,meera.gowda784@amrtech.com,13.021593,77.58521,RT Nagar,13:00,22:00,female,Legal,0,0,10
+EMP0785,Archana More,919690714075,archana.more785@amrtech.com,12.981017,77.535858,Vijayanagar,07:00,16:00,female,Product,0,0,10
+EMP0786,Varsha Bhat,918396729008,varsha.bhat786@amrtech.com,12.943514,77.597516,Jayanagar,11:00,20:00,female,Security,0,0,10
+EMP0787,Dinesh Tiwari,918910594463,dinesh.tiwari787@amrtech.com,12.930464,77.638732,Koramangala,14:00,23:00,male,Product,0,0,10
+EMP0788,Shilpa Jain,919710328466,shilpa.jain788@amrtech.com,12.863356,77.624689,Begur,08:30,17:30,female,Analytics,0,0,10
+EMP0789,Shankar Pandey,918329985271,shankar.pandey789@amrtech.com,13.003828,77.578276,Sadashivanagar,13:00,22:00,male,Legal,0,0,10
+EMP0790,Arjun Hegde,918571027407,arjun.hegde790@amrtech.com,13.004304,77.607691,RT Nagar,08:30,17:30,male,HR,0,0,10
+EMP0791,Girija Iyer,918476974480,girija.iyer791@amrtech.com,12.830657,77.654031,Electronic City,10:30,19:30,female,Data,0,1,10
+EMP0792,Shreyas Agarwal,918286817379,shreyas.agarwal792@amrtech.com,12.969266,77.775627,Whitefield,07:00,16:00,male,Engineering,0,0,10
+EMP0793,Rahul Tiwari,918604788242,rahul.tiwari793@amrtech.com,12.881748,77.615586,Hulimavu,08:30,17:30,male,DevOps,0,0,10
+EMP0794,Kiran Ghosh,919774509349,kiran.ghosh794@amrtech.com,12.898019,77.62172,HSR Layout,08:00,17:00,male,HR,0,0,10
+EMP0795,Akshitha Das,919218823320,akshitha.das795@amrtech.com,13.005268,77.567565,Rajajinagar,15:00,00:00,female,Infrastructure,0,0,10
+EMP0796,Dinesh Swamy,919785101763,dinesh.swamy796@amrtech.com,12.948559,77.69139,Marathahalli,08:30,17:30,male,Analytics,0,0,10
+EMP0797,Suma Joshi,917586795774,suma.joshi797@amrtech.com,13.102278,77.589144,Yelahanka,09:00,18:00,female,Data,0,0,10
+EMP0798,Prakash Thakur,919113106808,prakash.thakur798@amrtech.com,12.906679,77.632234,Bommanahalli,22:00,07:00,male,DevOps,0,0,10
+EMP0799,Amit Joshi,917439261284,amit.joshi799@amrtech.com,13.020763,77.642759,Kalyan Nagar,10:30,19:30,male,Data,0,0,10
+EMP0800,Praveen Gowda,917647181551,praveen.gowda800@amrtech.com,13.040547,77.633692,Kalyan Nagar,09:30,18:30,male,Engineering,0,0,10
+EMP0801,Chandana Pai,918991509618,chandana.pai801@amrtech.com,13.034113,77.612579,Nagavara,20:00,05:00,female,Analytics,0,0,10
+EMP0802,Naveen Nair,918144624141,naveen.nair802@amrtech.com,13.015665,77.583916,Malleshwaram,17:00,02:00,male,Infrastructure,0,0,10
+EMP0803,Vidya Deshpande,917054183126,vidya.deshpande803@amrtech.com,12.848316,77.649811,Electronic City,14:00,23:00,female,QA,0,0,10
+EMP0804,Arjun Das,917143925622,arjun.das804@amrtech.com,12.919358,77.628084,HSR Layout,07:30,16:30,male,DevOps,0,0,10
+EMP0805,Venkat Agarwal,918671270375,venkat.agarwal805@amrtech.com,12.89168,77.64765,HSR Layout,16:00,01:00,male,Marketing,0,0,10
+EMP0806,Roopa Reddy,919360427902,roopa.reddy806@amrtech.com,13.083568,77.575478,Yelahanka,06:30,15:30,female,Support,0,0,10
+EMP0807,Keerthi Nair,919863432302,keerthi.nair807@amrtech.com,12.927234,77.628561,HSR Layout,09:00,18:00,female,DevOps,0,0,10
+EMP0808,Rahul Patel,918185840646,rahul.patel808@amrtech.com,12.945218,77.701861,Marathahalli,12:00,21:00,male,Design,0,0,10
+EMP0809,Kavitha Yadav,919966754731,kavitha.yadav809@amrtech.com,12.900678,77.606177,BTM Layout,08:30,17:30,female,Sales,0,0,10
+EMP0810,Ganesh Patel,919147136659,ganesh.patel810@amrtech.com,12.933155,77.614287,BTM Layout,11:00,20:00,male,QA,0,0,10
+EMP0811,Shreyas Srivastava,917257922823,shreyas.srivastava811@amrtech.com,12.842868,77.661227,Electronic City,15:00,00:00,male,Engineering,0,0,10
+EMP0812,Arun Iyer,919095269219,arun.iyer812@amrtech.com,12.996151,77.580003,Sadashivanagar,09:30,18:30,male,DevOps,0,0,10
+EMP0813,Pradeep More,917828779668,pradeep.more813@amrtech.com,12.906571,77.681625,Sarjapura Road,07:30,16:30,male,Engineering,0,0,10
+EMP0814,Kavitha Mathur,918879048201,kavitha.mathur814@amrtech.com,12.98586,77.68686,KR Puram,07:30,16:30,female,Support,0,0,10
+EMP0815,Sunita Pandey,918493208421,sunita.pandey815@amrtech.com,12.997188,77.576756,Sadashivanagar,21:00,06:00,female,Finance,0,0,10
+EMP0816,Mohan Patel,917295822679,mohan.patel816@amrtech.com,12.916881,77.607194,BTM Layout,06:30,15:30,male,Support,0,0,10
+EMP0817,Keerthi Jain,917003091620,keerthi.jain817@amrtech.com,12.849486,77.619073,Begur,11:00,20:00,female,Infrastructure,0,0,10
+EMP0818,Divya Thakur,918563691059,divya.thakur818@amrtech.com,12.991891,77.654218,CV Raman Nagar,06:30,15:30,female,Infrastructure,0,0,10
+EMP0819,Savitha Deshpande,917815483101,savitha.deshpande819@amrtech.com,12.943484,77.5862,Basavanagudi,19:00,04:00,female,Support,0,0,10
+EMP0820,Archana Shetty,918760097041,archana.shetty820@amrtech.com,12.886553,77.643009,Kudlu Gate,18:00,03:00,female,Marketing,0,0,10
+EMP0821,Suresh Iyer,917767247805,suresh.iyer821@amrtech.com,12.873372,77.615049,Bannerghatta Road,21:00,06:00,male,Security,0,0,10
+EMP0822,Kavitha Dubey,919756302415,kavitha.dubey822@amrtech.com,12.867985,77.591691,Bannerghatta Road,18:00,03:00,female,Security,0,0,10
+EMP0823,Krishna Prasad,917210821160,krishna.prasad823@amrtech.com,12.969325,77.704411,Doddanekundi,20:00,05:00,male,Finance,0,0,10
+EMP0824,Usha Kapoor,919110570534,usha.kapoor824@amrtech.com,12.90797,77.603723,JP Nagar,07:00,16:00,female,Legal,0,0,10
+EMP0825,Vijay Pai,919396677171,vijay.pai825@amrtech.com,12.972964,77.550019,Rajajinagar,18:00,03:00,male,Analytics,0,0,10
+EMP0826,Vani Nair,919649708468,vani.nair826@amrtech.com,12.859915,77.661772,Electronic City,09:00,18:00,female,Data,0,0,10
+EMP0827,Ravi Verma,919231172272,ravi.verma827@amrtech.com,12.911219,77.605511,BTM Layout,07:00,16:00,male,QA,0,0,10
+EMP0828,Santosh Mishra,919821263164,santosh.mishra828@amrtech.com,12.923426,77.6036,Jayanagar,14:00,23:00,male,DevOps,0,0,10
+EMP0829,Mohan Patil,917453179940,mohan.patil829@amrtech.com,12.991251,77.57153,Sadashivanagar,14:00,23:00,male,Infrastructure,0,0,10
+EMP0830,Bhaskar Shinde,917447116404,bhaskar.shinde830@amrtech.com,13.013234,77.610398,Hebbal,18:00,03:00,male,Product,0,0,10
+EMP0831,Bhaskar Patel,919293085064,bhaskar.patel831@amrtech.com,13.018393,77.633195,Nagavara,12:00,21:00,male,Design,0,0,10
+EMP0832,Bhavana Pai,918771000941,bhavana.pai832@amrtech.com,12.874063,77.630908,Begur,10:30,19:30,female,Infrastructure,0,0,10
+EMP0833,Saritha Dubey,919343446878,saritha.dubey833@amrtech.com,12.967658,77.706924,Marathahalli,16:00,01:00,female,DevOps,0,0,10
+EMP0834,Murali More,918921996951,murali.more834@amrtech.com,12.899399,77.654516,HSR Layout,17:00,02:00,male,HR,1,0,10
+EMP0835,Divya Mishra,917580188682,divya.mishra835@amrtech.com,12.989314,77.723498,Doddanekundi,14:00,23:00,female,Legal,0,0,10
+EMP0836,Bhavana Sharma,919962321335,bhavana.sharma836@amrtech.com,12.996752,77.715296,Mahadevapura,07:30,16:30,female,Security,0,0,10
+EMP0837,Shiva Menon,917404960131,shiva.menon837@amrtech.com,12.90002,77.585847,Bannerghatta Road,08:00,17:00,male,Engineering,0,0,10
+EMP0838,Parvathi Das,918000702246,parvathi.das838@amrtech.com,12.96806,77.629397,Indiranagar,09:30,18:30,female,Data,0,0,10
+EMP0839,Venkat Roy,917331578205,venkat.roy839@amrtech.com,12.980254,77.708765,Doddanekundi,07:00,16:00,male,Analytics,0,0,10
+EMP0840,Prakash Bose,919474899565,prakash.bose840@amrtech.com,13.002484,77.589655,Sadashivanagar,14:00,23:00,male,Security,0,0,10
+EMP0841,Roopa Dubey,918638728074,roopa.dubey841@amrtech.com,12.85679,77.626925,Begur,08:30,17:30,female,QA,0,0,10
+EMP0842,Rashmi Patil,917517717617,rashmi.patil842@amrtech.com,13.031909,77.641682,Kalyan Nagar,08:30,17:30,female,Security,0,0,10
+EMP0843,Rahul Srivastava,919715250922,rahul.srivastava843@amrtech.com,12.919386,77.627649,HSR Layout,12:00,21:00,male,HR,0,0,10
+EMP0844,Geeta Menon,918403731150,geeta.menon844@amrtech.com,12.941031,77.635838,Koramangala,18:00,03:00,female,Support,0,0,10
+EMP0845,Harish More,919556073288,harish.more845@amrtech.com,12.913109,77.530235,Banashankari,15:00,00:00,male,Design,0,0,10
+EMP0846,Sneha Menon,917567747634,sneha.menon846@amrtech.com,12.922023,77.573171,Jayanagar,08:30,17:30,female,Finance,0,0,10
+EMP0847,Sneha Prasad,917365411459,sneha.prasad847@amrtech.com,12.992551,77.734604,Whitefield,11:00,20:00,female,HR,0,0,10
+EMP0848,Anitha Agarwal,919402158803,anitha.agarwal848@amrtech.com,12.979811,77.739382,Whitefield,21:00,06:00,female,DevOps,0,0,10
+EMP0849,Tejaswini Chatterjee,919251627092,tejaswini.chatterjee849@amrtech.com,12.986612,77.726038,Mahadevapura,02:00,11:00,female,DevOps,0,0,10
+EMP0850,Manjunath Dubey,917384806111,manjunath.dubey850@amrtech.com,12.910346,77.63747,HSR Sec 5,12:00,21:00,male,QA,0,0,10
+EMP0851,Bhavana Bhat,919550682924,bhavana.bhat851@amrtech.com,12.945495,77.779934,Whitefield,09:00,18:00,female,Marketing,1,0,10
+EMP0852,Prasad More,919676546979,prasad.more852@amrtech.com,12.937867,77.561021,Banashankari,02:00,11:00,male,Product,0,0,10
+EMP0853,Madhuri Pai,917669977163,madhuri.pai853@amrtech.com,12.900053,77.606903,BTM Layout,07:30,16:30,female,Infrastructure,0,0,10
+EMP0854,Ganesh Thakur,917634268193,ganesh.thakur854@amrtech.com,12.961426,77.767024,Whitefield,11:00,20:00,male,Security,0,0,10
+EMP0855,Rekha Hegde,918932999727,rekha.hegde855@amrtech.com,12.984574,77.630081,Indiranagar,06:30,15:30,female,Sales,1,0,10
+EMP0856,Venkat Pandey,919247409826,venkat.pandey856@amrtech.com,12.889455,77.619443,Hulimavu,06:30,15:30,male,Infrastructure,0,0,10
+EMP0857,Naveen Bose,919870157362,naveen.bose857@amrtech.com,12.890586,77.649902,Kudlu Gate,13:00,22:00,male,Engineering,0,0,10
+EMP0858,Ramesh Patel,917258170698,ramesh.patel858@amrtech.com,12.904347,77.684048,Sarjapura Road,02:00,11:00,male,Data,0,0,10
+EMP0859,Vinitha Kapoor,917035795037,vinitha.kapoor859@amrtech.com,12.923292,77.554996,Banashankari,09:30,18:30,female,QA,0,0,10
+EMP0860,Bhaskar Pai,917463390201,bhaskar.pai860@amrtech.com,12.920087,77.625515,BTM Layout,22:00,07:00,male,Engineering,0,0,10
+EMP0861,Satish Tyagi,917427794685,satish.tyagi861@amrtech.com,12.926218,77.581112,Jayanagar,02:00,11:00,male,Legal,0,0,10
+EMP0862,Ajay Singh,919150278891,ajay.singh862@amrtech.com,13.066578,77.633394,Thanisandra,16:00,01:00,male,Sales,0,0,10
+EMP0863,Pratibha Hegde,918432670675,pratibha.hegde863@amrtech.com,12.982667,77.692738,KR Puram,14:00,23:00,female,Sales,0,0,10
+EMP0864,Pavithra Bhat,919685346571,pavithra.bhat864@amrtech.com,12.998932,77.586901,Malleshwaram,08:00,17:00,female,Data,0,0,10
+EMP0865,Vijay Srivastava,918106724433,vijay.srivastava865@amrtech.com,13.043399,77.605674,Hebbal,13:00,22:00,male,Legal,0,0,10
+EMP0866,Mohan Murthy,917968870326,mohan.murthy866@amrtech.com,12.922823,77.629394,Koramangala,12:00,21:00,male,Product,0,0,10
+EMP0867,Roopa Deshpande,919236466111,roopa.deshpande867@amrtech.com,12.919806,77.637107,HSR Layout,14:00,23:00,female,Marketing,0,0,10
+EMP0868,Saritha Dubey,917656052639,saritha.dubey868@amrtech.com,12.877092,77.633574,Kudlu Gate,18:00,03:00,female,HR,0,0,10
+EMP0869,Savitha Iyer,917888015719,savitha.iyer869@amrtech.com,13.014982,77.711908,KR Puram,18:00,03:00,female,Marketing,0,0,10
+EMP0870,Deepak Hegde,919957222810,deepak.hegde870@amrtech.com,13.011294,77.656586,Banaswadi,09:30,18:30,male,Analytics,0,0,10
+EMP0871,Tarun Menon,919818493901,tarun.menon871@amrtech.com,12.914504,77.629981,HSR Layout,22:00,07:00,male,Legal,0,0,10
+EMP0872,Savitha Roy,917508469555,savitha.roy872@amrtech.com,13.055385,77.634317,Hennur,07:00,16:00,female,Product,0,0,10
+EMP0873,Shreyas Shetty,918778288911,shreyas.shetty873@amrtech.com,12.9652,77.725074,Whitefield,12:00,21:00,male,HR,0,0,10
+EMP0874,Shankar Chatterjee,918175945569,shankar.chatterjee874@amrtech.com,12.954848,77.741998,Varthur,08:00,17:00,male,Product,0,0,10
+EMP0875,Girija Thakur,919649765075,girija.thakur875@amrtech.com,12.919305,77.664833,Sarjapura Road,16:00,01:00,female,Data,0,0,10
+EMP0876,Praveen Chopra,917112032032,praveen.chopra876@amrtech.com,12.946095,77.642401,Koramangala,06:30,15:30,male,Finance,0,0,10
+EMP0877,Shilpa Agarwal,919789875688,shilpa.agarwal877@amrtech.com,12.998505,77.728935,Mahadevapura,10:00,19:00,female,Finance,0,0,10
+EMP0878,Kiran Singh,917971835392,kiran.singh878@amrtech.com,12.882246,77.66407,Harlur,07:00,16:00,male,Engineering,0,0,10
+EMP0879,Girish Gupta,919883379418,girish.gupta879@amrtech.com,13.073947,77.635512,Thanisandra,22:00,07:00,male,DevOps,0,0,10
+EMP0880,Arjun Thakur,919104288707,arjun.thakur880@amrtech.com,12.95338,77.679452,Marathahalli,08:00,17:00,male,Analytics,0,0,10
+EMP0881,Sneha Mukherjee,917179642495,sneha.mukherjee881@amrtech.com,12.915488,77.601768,BTM Layout,07:00,16:00,female,Design,0,0,10
+EMP0882,Tejaswini Chatterjee,919456439760,tejaswini.chatterjee882@amrtech.com,12.897491,77.657823,HSR Layout,17:00,02:00,female,Design,0,0,10
+EMP0883,Suresh Mishra,917469509900,suresh.mishra883@amrtech.com,13.007831,77.649021,Banaswadi,18:00,03:00,male,Sales,0,0,10
+EMP0884,Ganesh Mishra,919310130385,ganesh.mishra884@amrtech.com,12.970375,77.6301,Indiranagar,07:30,16:30,male,HR,0,0,10
+EMP0885,Shreyas Srivastava,917211722336,shreyas.srivastava885@amrtech.com,12.929992,77.630764,Koramangala,07:00,16:00,male,DevOps,0,0,10
+EMP0886,Archana Jain,917715054503,archana.jain886@amrtech.com,12.927725,77.597389,BTM Layout,09:00,18:00,female,HR,0,0,10
+EMP0887,Naveen Jain,919774984836,naveen.jain887@amrtech.com,12.882746,77.659137,Sarjapura Road,10:00,19:00,male,Sales,0,0,10
+EMP0888,Parvathi Bose,919346800656,parvathi.bose888@amrtech.com,12.980936,77.652952,Indiranagar,07:30,16:30,female,Product,0,0,10
+EMP0889,Vinitha Yadav,917867291356,vinitha.yadav889@amrtech.com,13.051542,77.625039,Hennur,13:00,22:00,female,Legal,0,0,10
+EMP0890,Ashok Patel,917530618370,ashok.patel890@amrtech.com,12.934762,77.609462,Koramangala,10:00,19:00,male,QA,0,0,10
+EMP0891,Pratibha Ghosh,918649642719,pratibha.ghosh891@amrtech.com,12.991295,77.623079,Indiranagar,09:30,18:30,female,Analytics,0,0,10
+EMP0892,Satish Tiwari,918634694666,satish.tiwari892@amrtech.com,12.90045,77.601014,Bannerghatta Road,14:00,23:00,male,Engineering,0,0,10
+EMP0893,Bhaskar Menon,917696317695,bhaskar.menon893@amrtech.com,12.898039,77.6033,Hulimavu,11:00,20:00,male,Security,0,0,10
+EMP0894,Sowmya Hegde,918916664525,sowmya.hegde894@amrtech.com,12.901684,77.659686,Kudlu Gate,09:00,18:00,female,Data,0,0,10
+EMP0895,Lakshmi Kumar,919673876247,lakshmi.kumar895@amrtech.com,12.911176,77.648566,HSR Layout,10:00,19:00,female,Infrastructure,0,0,10
+EMP0896,Rajesh Kumar,919611271078,rajesh.kumar896@amrtech.com,13.049882,77.590902,Hebbal,20:00,05:00,male,Legal,0,0,10
+EMP0897,Nikhil Patil,918897840239,nikhil.patil897@amrtech.com,12.899429,77.58316,JP Nagar,17:00,02:00,male,QA,0,1,10
+EMP0898,Dinesh Thakur,919699968591,dinesh.thakur898@amrtech.com,12.943921,77.723472,Marathahalli,08:00,17:00,male,Support,0,0,10
+EMP0899,Asha Kapoor,918499028775,asha.kapoor899@amrtech.com,13.05479,77.640243,Hennur,13:00,22:00,female,Engineering,0,0,10
+EMP0900,Nagesh Hegde,918422111278,nagesh.hegde900@amrtech.com,12.918496,77.605498,BTM Layout,14:00,23:00,male,Legal,0,0,10
+EMP0901,Kiran Chopra,918221405125,kiran.chopra901@amrtech.com,12.962644,77.685164,Marathahalli,08:30,17:30,male,Design,0,0,10
+EMP0902,Mohan Joshi,918955661068,mohan.joshi902@amrtech.com,12.905182,77.621826,BTM Layout,08:30,17:30,male,Analytics,0,0,10
+EMP0903,Sowmya Shetty,918582993601,sowmya.shetty903@amrtech.com,13.036917,77.598565,RT Nagar,07:30,16:30,female,Legal,0,0,10
+EMP0904,Mohan Rao,918257706935,mohan.rao904@amrtech.com,12.918209,77.579696,JP Nagar,07:00,16:00,male,Sales,0,0,10
+EMP0905,Pratibha Patil,919253338333,pratibha.patil905@amrtech.com,13.046424,77.634253,Nagavara,08:00,17:00,female,DevOps,0,0,10
+EMP0906,Roopa Srivastava,919271808426,roopa.srivastava906@amrtech.com,12.993438,77.560855,Malleshwaram,20:00,05:00,female,QA,0,0,10
+EMP0907,Ashok Swamy,918834181259,ashok.swamy907@amrtech.com,12.926677,77.606524,Koramangala,20:00,05:00,male,Design,0,0,10
+EMP0908,Prasad Bhat,917557113691,prasad.bhat908@amrtech.com,12.869584,77.62901,Begur,07:30,16:30,male,Design,0,0,10
+EMP0909,Siddharth Joshi,919617377805,siddharth.joshi909@amrtech.com,12.881761,77.576989,Bannerghatta Road,10:00,19:00,male,DevOps,0,0,10
+EMP0910,Divya Jain,919686333429,divya.jain910@amrtech.com,13.003442,77.588493,RT Nagar,08:00,17:00,female,Infrastructure,0,0,10
+EMP0911,Girish Patil,917195387472,girish.patil911@amrtech.com,12.931304,77.60895,BTM Layout,10:00,19:00,male,Finance,0,0,10
+EMP0912,Akshitha Singh,919963600727,akshitha.singh912@amrtech.com,12.91178,77.546191,Banashankari,09:30,18:30,female,Data,0,0,10
+EMP0913,Hema Shetty,917026333597,hema.shetty913@amrtech.com,13.029978,77.708472,KR Puram,09:30,18:30,female,QA,0,0,10
+EMP0914,Prasad Sharma,917754321211,prasad.sharma914@amrtech.com,12.888121,77.623914,Bommanahalli,08:00,17:00,male,DevOps,0,0,10
+EMP0915,Rohit Reddy,919773055184,rohit.reddy915@amrtech.com,12.925466,77.598866,Jayanagar,21:00,06:00,male,Product,0,0,10
+EMP0916,Rajesh Kamath,918986293827,rajesh.kamath916@amrtech.com,13.100564,77.573812,Yelahanka,06:30,15:30,male,Infrastructure,0,0,10
+EMP0917,Pratibha Hegde,919426410155,pratibha.hegde917@amrtech.com,13.031774,77.63581,Nagavara,08:00,17:00,female,Analytics,0,0,10
+EMP0918,Geeta Chopra,918424723488,geeta.chopra918@amrtech.com,12.966742,77.734249,Whitefield,07:00,16:00,female,Infrastructure,0,0,10
+EMP0919,Meera Murthy,917133887735,meera.murthy919@amrtech.com,12.928217,77.578,Basavanagudi,08:30,17:30,female,Finance,0,0,10
+EMP0920,Shiva Chauhan,918673174406,shiva.chauhan920@amrtech.com,12.90679,77.650958,HSR Layout,09:30,18:30,male,Product,0,0,10
+EMP0921,Ashok Shetty,917135842149,ashok.shetty921@amrtech.com,12.910619,77.557611,Banashankari,08:30,17:30,male,Data,0,0,10
+EMP0922,Nandini Hegde,917928313711,nandini.hegde922@amrtech.com,13.005868,77.586449,Malleshwaram,09:30,18:30,female,Support,0,0,10
+EMP0923,Tarun Singh,917397731675,tarun.singh923@amrtech.com,12.940949,77.769612,Whitefield,10:30,19:30,male,Sales,0,0,10
+EMP0924,Naveen Singh,918460786685,naveen.singh924@amrtech.com,12.875439,77.604423,Hulimavu,06:30,15:30,male,Legal,0,0,10
+EMP0925,Bhavana Menon,917421987239,bhavana.menon925@amrtech.com,13.016043,77.672595,Banaswadi,08:30,17:30,female,Security,0,0,10
+EMP0926,Venkat Roy,917156991958,venkat.roy926@amrtech.com,13.013925,77.685877,KR Puram,20:00,05:00,male,Sales,0,0,10
+EMP0927,Sowmya Reddy,919950867264,sowmya.reddy927@amrtech.com,13.040855,77.656606,Kalyan Nagar,08:30,17:30,female,Security,0,0,10
+EMP0928,Suresh Naidu,919235864235,suresh.naidu928@amrtech.com,12.951881,77.60687,Koramangala,16:00,01:00,male,Infrastructure,0,0,10
+EMP0929,Sunil Srivastava,917901280364,sunil.srivastava929@amrtech.com,13.009681,77.594703,Sadashivanagar,09:00,18:00,male,Finance,0,0,10
+EMP0930,Tarun More,919882455823,tarun.more930@amrtech.com,12.906473,77.591283,Jayanagar,08:30,17:30,male,QA,0,0,10
+EMP0931,Tejaswini Tiwari,919207873733,tejaswini.tiwari931@amrtech.com,12.939721,77.612961,Jayanagar,08:00,17:00,female,QA,0,0,10
+EMP0932,Meera Ghosh,918216625499,meera.ghosh932@amrtech.com,12.94386,77.57452,Jayanagar,07:00,16:00,female,Design,0,0,10
+EMP0933,Rakesh Pandey,918905452099,rakesh.pandey933@amrtech.com,12.915409,77.624919,HSR Layout,00:00,09:00,male,Engineering,0,0,10
+EMP0934,Arun Deshpande,917231068718,arun.deshpande934@amrtech.com,12.889276,77.584633,Bannerghatta Road,10:00,19:00,male,QA,0,0,10
+EMP0935,Krishna Srivastava,919964063863,krishna.srivastava935@amrtech.com,13.000047,77.565155,Rajajinagar,12:00,21:00,male,Analytics,0,0,10
+EMP0936,Lakshmi Ghosh,919881365834,lakshmi.ghosh936@amrtech.com,12.991427,77.729254,Doddanekundi,07:00,16:00,female,Infrastructure,0,0,10
+EMP0937,Nikhil Dubey,917566056427,nikhil.dubey937@amrtech.com,12.952547,77.759811,Whitefield,09:30,18:30,male,QA,0,0,10
+EMP0938,Nikhil Hegde,919939810510,nikhil.hegde938@amrtech.com,12.921683,77.600823,JP Nagar,21:00,06:00,male,Marketing,0,0,10
+EMP0939,Radha Menon,919649746105,radha.menon939@amrtech.com,12.986042,77.631665,Indiranagar,08:00,17:00,female,Data,0,0,10
+EMP0940,Bhaskar Kamath,918394838271,bhaskar.kamath940@amrtech.com,12.905284,77.636098,HSR Layout,19:00,04:00,male,Sales,0,0,10
+EMP0941,Aparna Jain,917733587041,aparna.jain941@amrtech.com,12.970846,77.702473,Marathahalli,08:30,17:30,female,Data,0,0,10
+EMP0942,Pooja Kulkarni,917459481183,pooja.kulkarni942@amrtech.com,13.026197,77.601228,Hebbal,09:30,18:30,female,Finance,0,0,10
+EMP0943,Vinitha Kulkarni,919536332631,vinitha.kulkarni943@amrtech.com,12.896263,77.640768,HSR Layout,21:00,06:00,female,HR,0,0,10
+EMP0944,Aparna Deshpande,917283725262,aparna.deshpande944@amrtech.com,12.935252,77.600781,Jayanagar,22:00,07:00,female,Finance,0,0,10
+EMP0945,Varun Dubey,918469741396,varun.dubey945@amrtech.com,12.901998,77.649711,HSR Sec 5,21:00,06:00,male,Support,0,0,10
+EMP0946,Karthik Ghosh,919466119912,karthik.ghosh946@amrtech.com,12.899372,77.565432,JP Nagar,19:00,04:00,male,Security,0,0,10
+EMP0947,Mohan Naidu,918912189154,mohan.naidu947@amrtech.com,12.905734,77.625306,Silk Board,10:00,19:00,male,Product,0,0,10
+EMP0948,Manjunath Chauhan,918627410430,manjunath.chauhan948@amrtech.com,12.983128,77.686635,Marathahalli,07:00,16:00,male,Finance,0,0,10
+EMP0949,Anitha Yadav,919732169658,anitha.yadav949@amrtech.com,13.016943,77.671622,KR Puram,14:00,23:00,female,Infrastructure,1,0,10
+EMP0950,Savitha Swamy,918674962768,savitha.swamy950@amrtech.com,13.080663,77.579926,Yelahanka,11:00,20:00,female,Design,0,0,10
+EMP0951,Anand Hegde,919449318527,anand.hegde951@amrtech.com,12.995933,77.65355,Indiranagar,01:00,10:00,male,Infrastructure,0,0,10
+EMP0952,Varun Ghosh,918478605304,varun.ghosh952@amrtech.com,12.95211,77.622024,Koramangala,09:00,18:00,male,QA,0,0,10
+EMP0953,Deepak Swamy,917268051302,deepak.swamy953@amrtech.com,12.942966,77.761521,Whitefield,10:00,19:00,male,Finance,0,0,10
+EMP0954,Hema Bhat,917471150679,hema.bhat954@amrtech.com,12.920703,77.601203,BTM Layout,12:00,21:00,female,Security,0,0,10
+EMP0955,Krishna Kulkarni,919685274976,krishna.kulkarni955@amrtech.com,12.939236,77.607911,Jayanagar,10:00,19:00,male,Finance,0,0,10
+EMP0956,Venkat Malhotra,917744790751,venkat.malhotra956@amrtech.com,12.918953,77.607251,Jayanagar,09:00,18:00,male,Sales,0,0,10
+EMP0957,Murali Patil,917662572988,murali.patil957@amrtech.com,12.901649,77.608901,BTM Layout,10:00,19:00,male,Data,0,0,10
+EMP0958,Suma Kapoor,917067464491,suma.kapoor958@amrtech.com,12.878637,77.64443,Kudlu Gate,18:00,03:00,female,Product,0,0,10
+EMP0959,Deepak Gowda,917589356566,deepak.gowda959@amrtech.com,12.896538,77.643774,HSR Sec 5,09:00,18:00,male,Marketing,0,0,10
+EMP0960,Prakash Chauhan,918828385501,prakash.chauhan960@amrtech.com,13.006271,77.611615,RT Nagar,15:00,00:00,male,Design,0,0,10
+EMP0961,Arjun Deshpande,918526032931,arjun.deshpande961@amrtech.com,13.077133,77.59508,Yelahanka,09:30,18:30,male,DevOps,0,0,10
+EMP0962,Vignesh Das,919154908810,vignesh.das962@amrtech.com,12.917856,77.657746,HSR Layout,11:00,20:00,male,Data,0,0,10
+EMP0963,Kavitha Dubey,919075620820,kavitha.dubey963@amrtech.com,12.926664,77.571136,Basavanagudi,07:30,16:30,female,Analytics,0,0,10
+EMP0964,Manoj Menon,919260905359,manoj.menon964@amrtech.com,13.026924,77.703089,KR Puram,07:00,16:00,male,Security,0,0,10
+EMP0965,Manoj Mishra,919620233330,manoj.mishra965@amrtech.com,12.927229,77.589541,Jayanagar,19:00,04:00,male,QA,0,0,10
+EMP0966,Bhaskar Rao,919938075532,bhaskar.rao966@amrtech.com,12.920955,77.619204,Silk Board,08:30,17:30,male,Marketing,0,0,10
+EMP0967,Rakesh Pandey,917046314343,rakesh.pandey967@amrtech.com,12.951845,77.696559,Marathahalli,14:00,23:00,male,Sales,0,0,10
+EMP0968,Rakesh Patil,918515756391,rakesh.patil968@amrtech.com,12.972804,77.55081,Rajajinagar,08:00,17:00,male,Infrastructure,0,0,10
+EMP0969,Nagesh Chatterjee,918305974315,nagesh.chatterjee969@amrtech.com,12.924692,77.620577,HSR Layout,09:30,18:30,male,Analytics,0,0,10
+EMP0970,Krishna Patel,919460414950,krishna.patel970@amrtech.com,12.926773,77.641182,HSR Layout,08:30,17:30,male,Engineering,0,0,10
+EMP0971,Amit Swamy,919082029167,amit.swamy971@amrtech.com,13.045185,77.617157,Hebbal,08:00,17:00,male,QA,0,0,10
+EMP0972,Ramesh Iyer,919644831247,ramesh.iyer972@amrtech.com,13.010972,77.726657,Mahadevapura,13:00,22:00,male,Data,0,0,10
+EMP0973,Nagesh Joshi,919541633324,nagesh.joshi973@amrtech.com,12.981616,77.672186,CV Raman Nagar,10:30,19:30,male,Analytics,0,0,10
+EMP0974,Ramesh Bose,918014453592,ramesh.bose974@amrtech.com,13.000924,77.579334,Malleshwaram,19:00,04:00,male,Sales,0,0,10
+EMP0975,Nisha Menon,919557842371,nisha.menon975@amrtech.com,12.924917,77.640512,HSR Layout,20:00,05:00,female,Legal,0,0,10
+EMP0976,Girish Mukherjee,918645689727,girish.mukherjee976@amrtech.com,12.841371,77.672452,Electronic City,08:30,17:30,male,DevOps,0,0,10
+EMP0977,Geeta Roy,918482088956,geeta.roy977@amrtech.com,12.886521,77.648423,Kudlu Gate,09:00,18:00,female,Engineering,0,0,10
+EMP0978,Deepa Jain,918712595879,deepa.jain978@amrtech.com,13.043609,77.620428,Hennur,08:30,17:30,female,Sales,0,0,10
+EMP0979,Rajesh Gupta,918631231993,rajesh.gupta979@amrtech.com,12.998501,77.777945,Whitefield,09:30,18:30,male,Marketing,0,0,10
+EMP0980,Rashmi Kumar,918240353129,rashmi.kumar980@amrtech.com,12.965332,77.541844,Vijayanagar,18:00,03:00,female,Legal,0,0,10
+EMP0981,Pratibha Chopra,917176169319,pratibha.chopra981@amrtech.com,13.023408,77.658199,Kalyan Nagar,08:30,17:30,female,QA,0,0,10
+EMP0982,Varun Thakur,919800601821,varun.thakur982@amrtech.com,13.061031,77.604141,Jakkur,14:00,23:00,male,Security,0,0,10
+EMP0983,Ramesh Kapoor,919509020413,ramesh.kapoor983@amrtech.com,12.989834,77.586787,Malleshwaram,08:00,17:00,male,HR,0,0,10
+EMP0984,Madhuri Yadav,917837199429,madhuri.yadav984@amrtech.com,12.975116,77.65616,CV Raman Nagar,11:00,20:00,female,Support,0,0,10
+EMP0985,Hema Kumar,919889662004,hema.kumar985@amrtech.com,12.834807,77.650128,Electronic City,09:30,18:30,female,Engineering,0,1,10
+EMP0986,Pooja Chopra,918915307177,pooja.chopra986@amrtech.com,12.941519,77.530065,Banashankari,09:30,18:30,female,Finance,0,0,10
+EMP0987,Divya Thakur,917394884830,divya.thakur987@amrtech.com,12.93493,77.708986,Marathahalli,12:00,21:00,female,Engineering,0,0,10
+EMP0988,Nagesh Srivastava,917523084612,nagesh.srivastava988@amrtech.com,12.900953,77.619848,HSR Layout,19:00,04:00,male,Analytics,0,0,10
+EMP0989,Satish Malhotra,919782734390,satish.malhotra989@amrtech.com,13.04396,77.608185,Thanisandra,20:00,05:00,male,Design,0,0,10
+EMP0990,Sunita Prasad,918265162573,sunita.prasad990@amrtech.com,13.017107,77.579822,RT Nagar,06:30,15:30,female,Sales,0,0,10
+EMP0991,Dinesh Mukherjee,918833879716,dinesh.mukherjee991@amrtech.com,13.046587,77.619961,Hennur,12:00,21:00,male,Analytics,0,0,10
+EMP0992,Deepa Mukherjee,917317814973,deepa.mukherjee992@amrtech.com,12.987042,77.738386,Whitefield,06:30,15:30,female,Data,0,0,10
+EMP0993,Asha Prasad,918136726892,asha.prasad993@amrtech.com,13.046798,77.661547,Hennur,11:00,20:00,female,Product,0,0,10
+EMP0994,Prasad Kulkarni,917766403264,prasad.kulkarni994@amrtech.com,12.94274,77.616274,Koramangala,21:00,06:00,male,Marketing,0,0,10
+EMP0995,Venkat Thakur,919763116394,venkat.thakur995@amrtech.com,12.908295,77.567023,JP Nagar,09:30,18:30,male,QA,0,0,10
+EMP0996,Suma Rao,919453906177,suma.rao996@amrtech.com,12.907169,77.62973,Bommanahalli,08:00,17:00,female,Analytics,0,0,10
+EMP0997,Naveen Kapoor,919750219066,naveen.kapoor997@amrtech.com,12.930512,77.610861,Silk Board,10:00,19:00,male,Engineering,0,0,10
+EMP0998,Smitha Kamath,918680751126,smitha.kamath998@amrtech.com,12.94131,77.575475,Jayanagar,08:00,17:00,female,Design,1,0,10
+EMP0999,Rohit Shinde,918734792059,rohit.shinde999@amrtech.com,12.907652,77.546401,Banashankari,09:30,18:30,male,Security,0,0,10
+EMP1000,Radha Kumar,918651087940,radha.kumar1000@amrtech.com,12.974183,77.641998,Indiranagar,08:00,17:00,female,Analytics,0,0,10

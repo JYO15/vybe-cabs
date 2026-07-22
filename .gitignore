@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+*.env
+.env
+data/distance_cache.db
+*.db
+*.log
+.DS_Store
+Thumbs.db

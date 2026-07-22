@@ -1,0 +1,75 @@
+{
+  "company_id": "WIPRO_MANYATA",
+  "company_name": "Wipro Manyata Tech Park",
+  "industry": "IT",
+  "active": true,
+  "timezone": "Asia/Kolkata",
+  "google_maps_api_key": "",
+  "offices": [
+    {
+      "name": "Wipro Manyata Tech Park, Hebbal",
+      "latitude": 13.0461,
+      "longitude": 77.6115,
+      "address": "Manyata Tech Park, Nagawara, Bengaluru 560045",
+      "geofence_radius_m": 350.0
+    }
+  ],
+  "shift": {
+    "slot_interval_minutes": 30,
+    "shift_duration_hours": 12,
+    "max_shift_hours": 15,
+    "min_shift_hours": 8,
+    "buffer_minutes": 12,
+    "traffic_buffer_pct": 0.3
+  },
+  "vehicle": {
+    "max_dead_km_per_shift": 13,
+    "max_dead_km_per_trip": 13,
+    "target_utilization_pct": 70,
+    "min_idle_between_trips_min": 5,
+    "max_idle_between_trips_min": 45,
+    "max_trips_per_shift": 8,
+    "capacity_mode": "cost"
+  },
+  "safety": {
+    "enforce_women_safety": true,
+    "night_start_hour": 18,
+    "night_end_hour": 6,
+    "late_night_hour": 22,
+    "woman_cannot_be_last_drop": true,
+    "escort_for_single_woman": true,
+    "escort_for_all_women": true,
+    "escort_for_late_night": true,
+    "escort_seat_reserved": true,
+    "early_morning_reorder": true
+  },
+  "cost": {
+    "rates_per_km": {
+      "dzire": 14,
+      "wagonr": 14,
+      "swift": 14,
+      "ertiga": 18,
+      "innova": 22,
+      "crysta": 24,
+      "tempo": 28,
+      "minibus": 35,
+      "default": 16
+    },
+    "escort_cost_per_duty": 500,
+    "escort_return_per_km": 15,
+    "overtime_threshold_min": 15,
+    "overtime_multiplier": 1.5,
+    "currency": "INR"
+  },
+  "scheduler": {
+    "algorithm": "greedy_chain",
+    "max_employees_per_trip": 6,
+    "min_employees_per_trip": 1,
+    "max_detour_pct": 30,
+    "prioritize_vip": true,
+    "time_slot_minutes": 30,
+    "vehicle_preference": "all",
+    "sla_window_minutes": 10,
+    "sla_priority": "balanced"
+  }
+}
